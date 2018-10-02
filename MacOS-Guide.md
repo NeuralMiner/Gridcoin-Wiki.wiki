@@ -1,12 +1,3 @@
-|| Mint || Decentralised Consensus |- || Launch Date || October 16, 2013
-|- || Developed by || Rob Halförd |- || Ticker || GRC |- || Plural ||
-Gridcoins |- || Subunit || mGRC =0.001 |- || Lowest Unit || 0.00000001 =
-1 Halförd |- || Operating System || Windows, Linux, macOS |- ||
-Algorithm || [Proof-of-Research](Proof-of-Research "wikilink");
-Proof-of-Stake and Proof-of-BOINC hybrid |- || Current Version ||
-3.7.16.0-Leisure |- || Release Date || September 4, 2018 |- || Blocktime
-|| Every 90 seconds |- || Reward || PoS + PoR |}
-
 ## App Download
 
 If you are not comfortable compiling your own app from source code, try
