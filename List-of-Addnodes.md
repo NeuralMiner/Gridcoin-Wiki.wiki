@@ -3,7 +3,7 @@
 file to make syncing much smoother.**  
 The list is regularly reviewed by *hostmaster(at)gridcoin.pl* and
 availability is published on [Gridcoin Nodes Network
-Status](https://status.gridcoin.pl/)/.  
+Status](https://status.gridcoin.pl/).  
 Add nodes with highest availability and check back often to make sure
 you're up to date.  
   
