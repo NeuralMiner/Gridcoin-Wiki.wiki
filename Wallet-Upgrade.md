@@ -1,6 +1,3 @@
-For a standard upgrade from the client, be sure to run as administrator
-and then click Upgrade QT Client -\> Upgrade Client.
-
 **Step by step guide for safe upgrade:**
 
   - Uninstall Gridcoin client from add/remove programs
