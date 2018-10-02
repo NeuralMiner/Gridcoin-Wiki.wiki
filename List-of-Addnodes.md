@@ -11,6 +11,8 @@ You can also add the node with the command: "addnode <node>
 \<add|remove|onetry\>" in the debug console, e.g.: "addnode
 node.gridcoin.us add" (without quotes).
 
+***
+
     ###
     ### NETWORK STATUS:
     ### https://status.gridcoin.pl/ by hostmaster(at)gridcoin.pl
@@ -58,7 +60,11 @@ node.gridcoin.us add" (without quotes).
     addnode=seattle.grcnode.deluxe-host.net # United States
     addnode=seattle.gridcoin.stablenode.net # United States
 
+***
+
 TESTNET CLIENTS ONLY:
+
+***
 
     addnode=vancouver01.gridcoin.ifoggz-network.xyz
     addnode=toronto01.gridcoin.ifoggz-network.xyz
