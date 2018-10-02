@@ -4,7 +4,7 @@ To make use of the auto unlock feature in the GridcoinResearch wallet:
 
 Pre Gridcoin Wallet version 3.7.12.0
 
-  - Type: `execute encrypt YourPassPhrase`
+  - Type: `encrypt YourPassPhrase`
 
 Post Gridcoin Wallet 3.7.12.0 release
 
