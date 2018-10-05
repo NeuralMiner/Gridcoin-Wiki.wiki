@@ -6,5 +6,5 @@ maintainers are:
 
   - @ifoggz = Windows
   - @tahvok = Arch
-  - @Marix = Redhat derivatives
+  - @Marix = Red Hat derivatives
   - @caraka = Debian derivatives
