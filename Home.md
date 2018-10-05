@@ -50,55 +50,43 @@ actually complements the security of the Proof-of-Stake system.
 
 ## Getting Started
 
-  - [Mining setup](Mining_setup "wikilink")
-  - [Get some coins](Get_some_coins "wikilink")
+  - [Mining setup](Mining-Setup "wikilink")
+  - [Get some coins](Get-Some-Coins "wikilink")
   - [FAQ](FAQ "wikilink")
-  - [Advantages & Features](Advantages_&_Features "wikilink")
+  - [Advantages & Features](Advantages-&-Features "wikilink")
   - [Gridcoinresearch config
-    file](Gridcoinresearch_config_file "wikilink")
+    file](Gridcoinresearch-config-file "wikilink")
   - [Linux Downloads
-    (pre-compiled)](Linux_Downloads_\(pre-compiled\) "wikilink")
-  - [Linux Guide (Build & Installation)](Linux_guide "wikilink")
+    (pre-compiled)](Linux-Downloads "wikilink")
+  - [Linux Guide (Build & Installation)](Linux-Guide "wikilink")
   - [Linux Guide (arm) (Build &
-    Installation)](Linux_guide_on_arm_devices "wikilink")
+    Installation)](Linux-Guide-on-ARM-Devices "wikilink")
   - [MacOS Guide (App download, Compile, &
-    Configuration)](OS_X_Guide "wikilink")
+    Configuration)](MacOS-Guide "wikilink")
   - [Release Info
     (Github)](https://github.com/gridcoin-community/Gridcoin-Research/releases)
-  - [Old release notes](Release_Info "wikilink")
-  - [Current BOINC Whitelist](Current_BOINC_Whitelist "wikilink")
-  - [List of Addnodes](List_of_Addnodes "wikilink")
-  - [Roadmap](Roadmap "wikilink")
+  - [Current BOINC Whitelist](Current-BOINC-Whitelist "wikilink")
+  - [List of Addnodes](List-of-Addnodes "wikilink")
 
 ## Gridcoin Wallet Information
 
-  - [Wallet upgrade](Wallet_upgrade "wikilink")
+  - [Wallet upgrade](Wallet-Upgrade "wikilink")
   - [Wallet Auto-unlock for
-    staking](Wallet_Auto-unlock_for_staking "wikilink")
-  - [Wallet features](Wallet_features "wikilink")
-  - [RPC commands](RPC_commands "wikilink")
-  - [Builders and Maintainers](Builders_and_Maintainers "wikilink")
+    staking](Wallet-Auto-Unlock-for-Staking "wikilink")
+  - [Builders and Maintainers](Builders-and-Maintainers "wikilink")
 
 ## Gridcoin Technical Information
 
   - [Overview](Proof-of-Research "wikilink")
   - [Proof-of-Stake](Proof-of-Research#Proof-of-Stake "wikilink")
-  - [Proof-of-BOINC (BOINC
-    Hash)](Proof-of-Research#Proof-of-BOINC "wikilink")
   - [Proof-of-Research](Proof-of-Research#Proof-of-Research "wikilink")
-  - [Reward
-    Schedule](Proof-of-Research#Proof-of-Research_Reward_Schedule "wikilink")
-  - [Reward Calculation
-    Example](Proof-of-Research#Gridcoin-Research_Reward_Calculation_Example "wikilink")
-  - [Research Savings Account
-    (RSA)](Proof-of-Research#Research_Savings_Account "wikilink")
   - [Protocol &
-    Architecture](Proof-of-Research#Protocol_and_Architecture "wikilink")
+    Architecture](Proof-of-Research#protocol-and-architecture "wikilink")
 
 ## Related topics
 
   - [BOINC](BOINC "wikilink")
-  - [Comparison to CureCoin](Comparison_to_CureCoin "wikilink")
+  - [Comparison to CureCoin](Comparison-to-CureCoin "wikilink")
 
 ## Metrics
 
@@ -120,12 +108,9 @@ actually complements the security of the Proof-of-Stake system.
   - By: Rob Halförd
   - Algorithm: [Proof-of-Research](Proof-of-Research "wikilink"), Reward
     based on Research contribution to BOINC secured via Proof-of-Stake
-  - Supply: See [Proof-of-Reseach Reward
-    Schedule](Proof-of-Research#Proof-of-Research_Reward_Schedule "wikilink"),
+  - Supply: See [Proof-of-Research](Proof-of-Research "wikilink"),
     inflation target approximately 3% per year
   - Block time: 90 Seconds
-  - Reward: See [Reward Calculation
-    Example](Proof-of-Research#Gridcoin-Research_Reward_Calculation_Example "wikilink")
   - Premined: 0% - Initial distribution based on Proof-of-Burn from
     Gridcoin Classic - Research Foundation Block = 340,569,880
 
@@ -163,12 +148,13 @@ scientific computations instead of securing the blockchain.
 ## Official Resources
 
   - [Volunteers, Roles &
-    Privileges](Volunteers,_Roles_&_Privileges "wikilink")
+    Privileges](Volunteers,-Roles,-&-Privileges "wikilink")
   - Website: <https://gridcoin.us/>
   - BOINCstats:
     <https://boincstats.com/en/stats/-1/team/detail/118094994/overview>
   - Gridcoinstats: <https://gridcoinstats.eu/>
   - Nuad.de: <https://www.nuad.de/block-explorer/>
+  - NeuralMiner.io: <https://GRCexplorer.neuralminer.io/>
   - Netsoft:
     <http://www.boinc.netsoft-online.com/e107_plugins/boinc/bp_home.php>
   - SETIBZH: <https://statsbzh.boinc-af.org/team.php?name=R3JpZGNvaW4=>
@@ -178,12 +164,6 @@ scientific computations instead of securing the blockchain.
     <https://signature.statseb.fr/index.py?action=team_badge&teamid=100454>
   - Project Whitelist and Blacklist:
     <https://gridcoin.ddns.net/pages/project-list.php>
-
-<!-- end list -->
-
-  - Gridcoin-Classic Burn:
-      - Burn Pool: <https://pool.gridcoin.us/Login.aspx> (Conversion is
-        not possible anymore)
 
 <!-- end list -->
 
@@ -204,8 +184,6 @@ scientific computations instead of securing the blockchain.
             <https://github.com/gridcoin-community/Gridcoin-Tasks>
           - Marketing images:
             <https://github.com/gridcoin-community/Gridcoin-Marketing>
-          - Branding images:
-            <https://github.com/gridcoin-community/Gridcoin-Branding_Package>
           - Fan Site: <https://gridcoin.network>
           - Fan Site: <https://gridcoin.science>
           - Fan Site: <https://gridcoin.io>
@@ -214,7 +192,6 @@ scientific computations instead of securing the blockchain.
 
   - Images:
       - Launchpad: <https://launchpad.net/gridcoin>
-      - Bintray: <https://bintray.com/gridcoin>
       - AUR Qt: <https://aur.archlinux.org/packages/gridcoinresearch-qt>
       - AUR daemon:
         <https://aur.archlinux.org/packages/gridcoinresearchd/>
@@ -226,7 +203,6 @@ scientific computations instead of securing the blockchain.
         trading pairs)
       - Bittrex: <https://bittrex.com/Market/?MarketName=BTC-GRC>
       - HolyTransaction: <https://holytransaction.com/>
-      - OpenLedger: <https://openledger.io/> (GRC/BTC and GRC/BTS)
       - BTSABC: <https://bit.btsabc.org/#/market/OPEN.GRC_OPEN.BTC>
       - Bitshares-Light: <https://bitshares.org/>
       - Door.One: <https://door.one/>
@@ -245,11 +221,6 @@ scientific computations instead of securing the blockchain.
 
 <!-- end list -->
 
-  - Stores:
-      - CoinToPay: <https://cointopay.com/M_MarketOverview.jsp>
-
-<!-- end list -->
-
   - 3rd-Party wallets:
       - CoinVault: <https://coinvault.io>
       - Coinomi: <https://coinomi.com/>
@@ -265,17 +236,13 @@ scientific computations instead of securing the blockchain.
         <https://cryptocurrencytalk.com/topic/13139-os-x-builds-feedback-bug-reporting/>
       - Bitcointalk: <https://bitcointalk.org/index.php?topic=324118.0>
       - Steemit: <https://steemit.com/created/gridcoin>
-      - BeyondBOINC: <https://beyondboinc.net/>
       - Reddit: <https://reddit.com/r/gridcoin>
       - Reddit (ru): <https://reddit.com/r/russiangridcoin>
       - Rocket.Chat: <https://chat.gridcoin.io/channel/general>
       - IRC: \#gridcoin (must be registered with NickServ) on Freenode
         or
         <https://kiwiirc.com/client/irc.freenode.net:6697/#gridcoin-help>
-      - Snoonet IRC:
-        <https://kiwiirc.com/client/irc.snoonet.org:6697/#gridcoin>
       - Gridcoin Telegram: <https://t.me/gridcoin>
-      - BOINC Telegram: <https://t.me/BOINC_Telegram>
       - Discord: <https://discord.me/page/gridcoin>
       - Slack:
         <https://join.slack.com/t/teamgridcoin/shared_invite/enQtMjk2NTI4MzAwMzg0LTUzMmY0YjdiNzYxYzQ0MDc3MGE1NjQ3Nzg2NWMzZTUzMjAwZjdhMWI1YWUzMDE4YzQyZjVjMjMzOTc1M2RmMmM/>
@@ -284,14 +251,8 @@ scientific computations instead of securing the blockchain.
 
   - Social Media:
       - Twitter: <https://twitter.com/GridcoinNetwork>
-      - Archive.org: <https://archive.org/details/@gridcoin>
-      - Castbox: <https://castbox.fm/creator/episodes?cid=1244183>
-      - SoundCloud: <https://soundcloud.com/gridcoin-community-hangouts>
-      - Mixcloud: <https://www.mixcloud.com/gridcoin_hangouts/>
-      - Talkshoe:
-        <http://talkshoe.com/talkshoe/web/talkCast.jsp?masterId=142176&cmd=tc>
       - YouTube:
-        <https://www.youtube.com/channel/UC0Z3uczcC2okYRrLLCZFrMQ>
+        <https://www.youtube.com/c/GridcoinNetwork>
       - Tumblr: <https://gridcoin.tumblr.com/>
       - Google+: <https://plus.google.com/+GridcoinOfficial>
       - Facebook: <https://facebook.com/gridcoins>
@@ -313,20 +274,7 @@ scientific computations instead of securing the blockchain.
       - Github contribution:
         <https://github.com/gridcoin-community/Gridcoin-Research/graphs/contributors>
 
-## This Wiki
-
-Consult the [User's
-Guide](https://meta.wikimedia.org/wiki/Help:Contents) for information on
-using the wiki software.
-
-Nothing can be lost, all is reversible, so feel free to hack away.
-
 ## Other Wikis
 
   - Wikipedia: <https://en.wikipedia.org/wiki/Gridcoin>
   - Russian Wiki: <https://reddit.com/r/russiangridcoin/wiki/>
-
-## Discussion
-
-For specific wiki discussion, see this thread:
-<https://cryptocurrencytalk.com/topic/15919-mediawiki-for-gridcoin/>
