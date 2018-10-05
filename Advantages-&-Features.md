@@ -36,7 +36,7 @@ Research Age payment system, coin age and research age can accrue up to
 pay a researcher/miner or an investor without any loss of coins.
 
 The Gridcoin wallet has integrated web features such as Block Explorer
-Links, Exchange Links, and Gridcoin TeamBoinc Stats link.
+Links, Exchange Links, and Gridcoin BOINC Team Stats link.
 
 ## Benefit of Decentralization
 
@@ -68,22 +68,22 @@ Very attractive deflationary coin mint schedule (for investors).
 
 ## Integrated Research
 
-Boinc Miners earn Proof Of Research Interest Plus a Research Subsidy
+BOINC Miners earn Proof Of Research Interest Plus a Research Subsidy
 
 Researchers have a Savings Account capable of paying back payments up to
-6 months old (Boinc work must be done while Gridcoin Node is offline)
+6 months old (BOINC work must be done while Gridcoin Node is offline)
 once Research Age feature is live.
 
-Scalable – Supports virtually unlimited quantity of Boinc Researchers
+Scalable – Supports virtually unlimited quantity of BOINC Researchers
 
 ## Robust Security model
 
 Coin mint subsidy Integrity is maintained - Researcher must submit a
 valid CPID for all blocks, and the validity is checked by a third party
-credit node by other nodes\!
+credit node by other nodes!
 
-Consistent Boinc Rewards using a magnitude consensus system (Magnitude
-calculation method ).
+Consistent BOINC Rewards using a magnitude consensus system (Magnitude
+calculation method).
 
 High Security – 51% attack would mean an attacker has 51% of the coins.
 There is no logic in that attack.
@@ -120,7 +120,7 @@ Showblock with Extended fields per block (Project, RAC, CPID, etc)
 
 Wireframe rendering
 
-Listitem projects (Gridcoin whitelisted boinc projects)
+Listitem projects (Gridcoin whitelisted BOINC projects)
 
 Listitem network (Average RAC per project globally)
 
@@ -131,18 +131,3 @@ Listitem Explainmagnitude (audit magnitude assessment by component)
 Run time contract execution (beta)
 
 In client voting for foundation votes.
-
-Distributed Autonomous Corporations: We are designing a boinc DAC for
-distributed finance. This is a quant hedge fund allowing GRC invested in
-a DAC ticker for off chain growth. The quant fund invests in financial
-instruments and places capital gains/losses back in the fund. (25%
-coded).
-
-Gridcoin Foundation Boinc Projects: Allows boinc users to participate in
-our own custom made boinc projects. Currently we have a financial
-options analyzer (50% coded) - a true custom boinc project
-(finance.gridcoin.us).
-
-SQL Querying by block/transaction, coin confirmations (shows when coins
-are acknowledged by recipient) and dynamic schema replication coming
-soon. (75% coded)
