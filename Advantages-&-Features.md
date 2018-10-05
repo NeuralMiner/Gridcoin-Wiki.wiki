@@ -64,8 +64,7 @@ Low maintenance / Easy to support the new wallet
 
 You will earn interest per year on your coins, plus a research subsidy
 
-Very attractive deflationary coin mint schedule (for investors), see
-<http://wiki.gridcoin.us/Proof-of-Research#Proof-of-Research_Reward_Schedule>
+Very attractive deflationary coin mint schedule (for investors).
 
 ## Integrated Research
 
