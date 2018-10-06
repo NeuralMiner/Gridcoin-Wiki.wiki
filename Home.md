@@ -1,3 +1,5 @@
+![](https://i.imgur.com/Xt2bOyw.png)
+
 ## Gridcoin Introduction
 
 Gridcoin (Ticker: GRC) is a decentralized, open-source, math-based
