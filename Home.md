@@ -48,44 +48,8 @@ work is not only used to measure the subsidy and provide a unique
 alternative to classic work measuring Proof-of-Work schemes, but
 actually complements the security of the Proof-of-Stake system.
 
-## Getting Started
-
-  - [Mining setup](Mining-Setup "wikilink")
-  - [Get some coins](Get-Some-Coins "wikilink")
-  - [FAQ](FAQ "wikilink")
-  - [Advantages & Features](Advantages-&-Features "wikilink")
-  - [Gridcoinresearch config
-    file](Gridcoinresearch-config-file "wikilink")
-  - [Linux Downloads
-    (pre-compiled)](Linux-Downloads "wikilink")
-  - [Linux Guide (Build & Installation)](Linux-Guide "wikilink")
-  - [Linux Guide (arm) (Build &
-    Installation)](Linux-Guide-on-ARM-Devices "wikilink")
-  - [macOS Guide (App download, Compile, &
-    Configuration)](macOS-Guide "wikilink")
   - [Release Info
     (Github)](https://github.com/gridcoin-community/Gridcoin-Research/releases)
-  - [Current BOINC Whitelist](Current-BOINC-Whitelist "wikilink")
-  - [List of Addnodes](List-of-Addnodes "wikilink")
-
-## Gridcoin Wallet Information
-
-  - [Wallet upgrade](Wallet-Upgrade "wikilink")
-  - [Wallet Auto-unlock for
-    staking](Wallet-Auto-Unlock-for-Staking "wikilink")
-  - [Builders and Maintainers](Builders-and-Maintainers "wikilink")
-
-## Gridcoin Technical Information
-
-  - [Overview](Proof-of-Research "wikilink")
-  - [Proof-of-Stake](Proof-of-Research#Proof-of-Stake "wikilink")
-  - [Proof-of-Research](Proof-of-Research#Proof-of-Research "wikilink")
-  - [Protocol &
-    Architecture](Proof-of-Research#protocol-and-architecture "wikilink")
-
-## Related topics
-
-  - [BOINC](BOINC "wikilink")
 
 ## Metrics
 
