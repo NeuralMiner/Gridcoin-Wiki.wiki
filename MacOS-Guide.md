@@ -1,7 +1,7 @@
 ## App Download
 
 If you are not comfortable compiling your own app from source code, try
-downloading the Gridcoin DMG installation file hosted on Github. The
+downloading the Gridcoin DMG installation file hosted on GitHub. The
 DMGs are updated automatically with each new revision of Gridcoin, so
 you can find the latest DMG installation files here:
 
@@ -18,22 +18,6 @@ found on the App Store, ensure that your system preferences/Security &
 Privacy/General/ Allow Apps downloaded from: "App Store and identified
 developers" is selected, or else the Gridcoin app will not run and you
 will get an error message.
-
-**Now that you have the Gridcoin Wallet App, you will need to configure
-it. The guide for doing this is located
-here:**
-
-[Configuration](http://wiki.gridcoin.us/MacOS_Guide#Gridcoin_Configuration)
-
-**If you are still having issues getting your App to run, there is a
-trouble shooting guide here:**
-
-[Trouble Shooting](http://wiki.gridcoin.us/MacOS_Guide#Trouble_Shooting)
-
-**The Wallet needs upgrading periodically. The guide for manually
-upgrading is located here:**
-
-[Upgrading](http://wiki.gridcoin.us/MacOS_Guide#Upgrading)
 
 ## Compilation With Homebrew
 
@@ -94,11 +78,6 @@ Hold down CMD-Shift & . (dot)--All the hidden files will become
 visible--Hold down CMD-Shift & . (dot) a second time to hide the files
 again.
 
-**Now that you have the Gridcoin Wallet App, you will need to configure
-it. The
-[Configuration](http://wiki.gridcoin.us/MacOS_Guide#Gridcoin_Configuration)
-guide for doing this is located immediately below.**
-
 ## Compiling with Auto Tools
 
 The commands in this guide should be executed in a Terminal application.
@@ -133,8 +112,8 @@ with:
 
 `   cd /Gridcoin-Research`
 
-"make clean" cleans out previous builds\!\!\!\!\!\! Do this between
-versions\!
+"make clean" cleans out previous builds! Do this between
+versions!
 
 `   make clean`
 
@@ -168,7 +147,7 @@ developers" is selected, or else the Gridcoin app will not run and you
 will get an error message.
 
 **Step Two** Open the App, say yes to “Allow Connections” and wait for a
-popup to enter your Boinc email address.
+popup to enter your BOINC email address.
 
 **Step Three** Prior to being able to stake or transfer Gridcoin to and
 from the Gridcoin client you need to fully sync the Gridcoin client to
@@ -185,7 +164,7 @@ directory.
 **Caveat\~** The "/Users/your name
 here/Library/Application/Support/GridcoinResearch" is a hidden folder.
 You must make it visible either by Terminal command, shortcut, or
-application script widget. In MacOS Sierra Apple added a Finder keyboard
+application script widget. In macOS Sierra Apple added a Finder keyboard
 shortcut that makes it possible to quickly show all the hidden files and
 folders. You just need to do the following:  
 Hold down CMD-Shift-. (dot)--All the hidden files will become
@@ -221,9 +200,9 @@ hours after deposit for incoming GRC to "mature". So keep your App open
 during this time so that it can download the block chain. Keep your
 wallet fully unlocked for now. When your coins mature, check for your
 beacon status by going to the help menu/Debug window/console in you
-Gridcoin App and send out an "execute beaconstatus" command to see if
+Gridcoin App and send out an `beaconstatus` command to see if
 your beacon is in the Neural Network. If it is not there, perform an
-"execute advertisebeacon" command. A small transaction will then
+`advertisebeacon` command. A small transaction will then
 automatically (0.00011 GRC) leave your wallet. This is your "beacon",
 which means your wallet can now receive and send Gridcoins.
 
@@ -239,15 +218,11 @@ mode and can learn more about these options on the [Gridcoin Home
 Page](https://gridcoin.us). The basic setup steps above will provide you
 with the default Solo mining option.
 
-**If you are having any issues, look in the [Trouble
-Shooting](http://wiki.gridcoin.us/MacOS_Guide#Trouble_Shooting)
-section.**
-
 **More detailed general operational information can be found at
 [Gridcoin Getting
-Started](http://wiki.gridcoin.us/Main_Page#Getting_Started).**
+Started](Home "wikilink").**
 
-## Trouble Shooting
+## Troubleshooting
 
 **If you’ve followed all steps and you still aren’t receiving GRC, you
 can try the following things:**
@@ -269,11 +244,11 @@ persists. This alone works many times.
 **Check** to make sure that if your wallet has been encrypted, it is
 fully unlocked, and a "beacon" has been sent.
 
-**Make sure** at least one project has RAC \> 100, which means your
+**Make sure** at least one project has RAC > 100, which means your
 Recent Average Credit within BOINC system is at least 100.
 
-**In the Gridcoin Wallet**, open Help -\> Debug Window -\> Console.
-Enter ‘getstakinginfo’. If your wallet has entered the blockchain, you
+**In the Gridcoin Wallet**, open Help -> Debug Window -> Console.
+Enter `getstakinginfo`. If your wallet has entered the blockchain, you
 will see ‘staking: true’. If you don’t see this, then your wallet has
 not been processed by the blockchain.
 
@@ -283,18 +258,18 @@ false, then either you have not joined the Gridcoin team, the BOINC
 project is not whitelisted, your RAC is too low, or your CPID has not
 otherwise been connected with your wallet.
 
-**Enter ‘list rsa’** in the debug console (Help -\> Debug Window -\>
+**Enter ‘list rsa’** in the debug console (Help -> Debug Window ->
 Console). If everything is working, then below “Payment Window: 14” you
 should see a list of CPID, Magnitude, Payment Magnitude, Daily
 Paid/Owed, and others. If nothing appears below Payment Window, then
 your CPID (from BOINC) has not been incorporated into the Blockchain.
 
-**Enter ‘execute beaconstatus’ to see if your beacon is in the Neural
+**Enter `beaconstatus` to see if your beacon is in the Neural
 Network.**
 
 **If you are still having issues, visit the [macOS
 Forum](https://cryptocurrencytalk.com/topic/13139-os-x-builds-feedback-bug-reporting/)
-or our [Gridcoin Slack channel](https://teamgridcoin.slack.com) for help
+or our [Gridcoin Slack channel](https://join.slack.com/t/teamgridcoin/shared_invite/enQtMjk2NTI4MzAwMzg0LTUzMmY0YjdiNzYxYzQ0MDc3MGE1NjQ3Nzg2NWMzZTUzMjAwZjdhMWI1YWUzMDE4YzQyZjVjMjMzOTc1M2RmMmM/) for help
 for help.**
 
 ## Upgrading
@@ -353,14 +328,14 @@ You can communicate and collaborate with other testnet users on the
 \#development channel of Slack, so you should install it now if you have
 not done so already. You will need to post your BOINC email on one of
 our forums with a request to be invited to join the Gridcoin Slack
-channel. Once joining, you should also join the Slack \#testnet channel.
+channel. Once joining, you should also join the Slack #testnet channel.
 
 Don't use same application for prod and testnet. Use two different
 compiled applications (testnet and production) in two different
 directory locations of your choice. Never run the testnet app in
 production. The production application should always be master release
 and testnet is from the latest development or staging branch commit as
-directed on Slack \#development channel.
+directed on Slack #development channel.
 
 **To run testnet alone:**
 
@@ -368,27 +343,27 @@ Compile the the testnet app using the method located at: [macOS
 Build](https://github.com/gridcoin-community/Gridcoin-Research/blob/development/doc/build-macos.md)
 
 Then using Terminal, go to the directory Gridcoin-Research was installed
-in, and open the unix executable file with these commands:
+in, and open the Unix executable file with these commands:
 
 ./src/qt/gridcoinresearch -printtoconsole -debug=true -testnet (If you
 used the "make" command to compile.)
 
 If you used the "make deploy" commond option to make an app, use this
-command to open the the app in testate mode:
+command to open the app in testate mode:
 
 open -a /the/path/to/your/app/gridcoinresearch.app --args -testnet
 (Clicking on the App normally, will not open testnet mode)
 
 This will automatically create the
-/Users/your\_name\_here/Library/Application/Support/GridcoinResearch/testnet
+/Users/your_name_here/Library/Application/Support/GridcoinResearch/testnet
 directory and all required files in it. As the wallet opens, put your
 Boinc email into the prompt if desired. Then make sure the wallet says
-"Gridcoin Wallet \[testnet\]" at the top to make sure it will download
-testnet blocks. You need to ask @brod on Slck to send you a testnet
+"Gridcoin Wallet [testnet]" at the top to make sure it will download
+testnet blocks. You need to ask @brod on Slack to send you a testnet
 block.data bootstrap file to actually start syncing the wallet.
 
 The block file is small and it presently takes about two hours to sync
-up. In the testnet directory located under "\~Library/Application
+up. In the testnet directory located under "~Library/Application
 Support/gridcoinresearch" open the gridcoinresearch.conf file and remove
 the default lines and replace with:
 
@@ -403,10 +378,9 @@ addnode=testnet.dihelix.com
 addnode=ormgas.com  
 addnode=gridcoin.ddns.net  
 org=your Slack/Rocket.Chat nickname here.  
-After the wallet is synced-up, ask someone on Slack \#testnet channel to
-give you some testnet coins. Wait for the coins to arrive, then "execute
-advertisebeacon" in the wallet console to make a new beacon. Then ask
-"@brod" (on Slack \#development channel) to add your CPID to the testnet
+After the wallet is synced-up, ask someone on Slack #testnet channel to
+give you some testnet coins. Wait for the coins to arrive, then `advertisebeacon` in the wallet console to make a new beacon. Then ask
+"@brod" (on Slack #development channel) to add your CPID to the testnet
 superblock.
 
 **To run testnet simultaneously with production wallet on same
@@ -419,7 +393,6 @@ blockchain files. To run production wallet, you just click and open the
 GridcoinResearch.App normally along side the testnet version.
 
 While using testnet, you can expect ERRORS. This is normal, and part of
-the testing process. Share your findings with others on Slack
-\#development channel to help work out the bugs.
+the testing process. Share your findings with others on Slack #development channel to help work out the bugs.
 
-\~Happy testing.
+~Happy testing.

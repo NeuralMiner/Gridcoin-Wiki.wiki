@@ -1,9 +1,9 @@
 **Step by step guide for safe upgrade:**
 
   - Uninstall Gridcoin client from add/remove programs
-  - Delete all folders related to Gridcoin from C:\\Program Files
+  - Delete all folders related to Gridcoin from C:\Program Files
   - Show hidden folders, files, and drives (In Folder Options, View tab)
-  - Go to %AppData%\\Roaming\\GridcoinResearch\\ and delete all content
+  - Go to %AppData%\Roaming\GridcoinResearch\ and delete all content
     EXCEPT your wallet.dat and gridcoinresearch.conf files, and
     walletbackups directory
   - Download new GridcoinResearch.msi

@@ -1,17 +1,16 @@
 Note: These instructions are for Debian based systems, openSUSE and
-Fedora, please see instructions on Github for other systems.
+Fedora, please see instructions on GitHub for other systems.
 
 ## Pre-compiled binaries
 
 If you prefer to use a repository rather than compile yourself, jump to
-[Linux Downloads
-(pre-compiled)](Linux_Downloads_\(pre-compiled\) "wikilink")
+[Linux Downloads](Linux-Downloads "wikilink")
 
 ## Dependencies
 
 All Installations:
 
-Debian / ubuntu:
+Debian / Ubuntu:
 
 `sudo apt-get install git libdb-dev libdb++-dev build-essential libtool
 autotools-dev automake pkg-config libssl-dev libevent-dev bsdmainutils
@@ -47,7 +46,7 @@ qrencode-devel qt5-qtcharts-devel`
 
 **New Build**
 
-For if you do not have an existing \~/Gridcoin-Research folder from a
+For if you do not have an existing ~/Gridcoin-Research folder from a
 previous build.
 
 `cd ~`
@@ -65,7 +64,7 @@ OR
 **Upgrade Existing Build**
 
 For if you have previously built the client and have an existing
-\~/Gridcoin-Research folder.
+~/Gridcoin-Research folder.
 
 `cd ~/Gridcoin-Research`
 
@@ -90,7 +89,7 @@ use ssl:
 
 `./configure --with-incompatible-bdb`
 
-For Systems with low RAM (e.g. \<1GB RAM) such as Raspberry Pi's use the
+For Systems with low RAM (e.g. <1GB RAM) such as Raspberry Pi's use the
 following configure command in place of the one above.
 
 `./configure --with-incompatible-bdb CXXFLAGS="--param ggc-min-expand=1
@@ -134,7 +133,7 @@ From command line:
 
 Within this folder create a file containing the information from the
 page
-[Gridcoinresearch\_config\_file](Gridcoinresearch_config_file "wikilink")
+[Gridcoinresearch config file](Gridcoinresearch-Config-File "wikilink")
 
 ## Blockchain snapshot (optional)
 
@@ -156,7 +155,7 @@ Finally Restart the client
 You really only need SSL if you are controlling Gridcoin directly from
 another host over a public network/internet using RPC.
 
-This does not apply to most people, even if you are using ssh from
+This does not apply to most people, even if you are using SSH from
 another computer.
 
 First, add this line to gridcoinresearch.conf
@@ -183,9 +182,9 @@ This should return the current difficulty and other network settings.
 ## Known Issues
 
 There are occasionally issues with the permission of the
-\~/.GridcoinResearch folder, depending on which user first
+~/.GridcoinResearch folder, depending on which user first
 built/installed/ran the binary, such as root.
 
-Simply change the ownership of the file to your user using this command
+Simply change the ownership of the file to your user using this command:
 
 `chown $USER -R ~/.GridcoinResearch`

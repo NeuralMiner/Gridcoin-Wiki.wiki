@@ -29,7 +29,7 @@ James Owens - Developer
 
 #### Client Builds
 
-Richard Leckinger - Bintray
+Richard Leckinger - Launchpad
 
 @caraka
 
@@ -51,13 +51,13 @@ Tobias Becke
 
 @quezacoatl
 
-#### Testnet Co-ordinator
+#### Testnet Co-Ordinator
 
 Anonymous
 
 @barton26
 
-#### Exchange Co-ordinator / Point of Contact
+#### Exchange Co-Ordinator / Point of Contact
 
 Anonymous
 
@@ -69,17 +69,11 @@ Anonymous
 
 <https://gridcoin.us>
 
-**Owner**
-
-@gridcoin
-
-''' Web Developers '''
+``` Web Developers ```
 
 @cm
 
 @barton26
-
-@Peppernrino
 
 #### Gridcoin Stats
 
@@ -105,11 +99,9 @@ Anonymous
 
 @dutch
 
-### The Gridcoin University
-
 #### Community Hangouts
 
-**Organiser**
+**Organizer**
 
 @Peppernrino @fkinglag
 
@@ -125,7 +117,7 @@ recognize you by - i.e. your IRC username
 
 #### The Fireside
 
-**Organiser**
+**Organizer**
 
 @jringo
 
@@ -135,7 +127,7 @@ Thursdays @ 8pm EST
 
 **Location**
 
-Gridcoin Discord in \#the-fireside channel
+Gridcoin Discord in #the-fireside channel
 
 ## Privileges
 
@@ -144,16 +136,9 @@ trusted with access to important accounts.
 
 ### Master Key Holders
 
-*Active:*
-
   - @quezacoatl, gh/quez
   - @ravon
   - @ifoggz
-
-*Inactive:*
-
-  - @RTMoney, gh/GridResearchCorp
-  - @gridcoin
 
 ### Gridcoin on Github
 

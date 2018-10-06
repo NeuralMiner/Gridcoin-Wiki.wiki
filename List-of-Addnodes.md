@@ -6,9 +6,9 @@ availability is published on [Gridcoin Nodes Network
 Status](https://status.gridcoin.pl/).  
 Add nodes with highest availability and check back often to make sure
 you're up to date.  
-  
+
 You can also add the node with the command: "addnode <node>
-\<add|remove|onetry\>" in the debug console, e.g.: "addnode
+<add|remove|onetry>" in the debug console, e.g.: "addnode
 node.gridcoin.us add" (without quotes).
 
 ***
@@ -16,12 +16,12 @@ node.gridcoin.us add" (without quotes).
     ###
     ### NETWORK STATUS:
     ### https://status.gridcoin.pl/ by hostmaster(at)gridcoin.pl
-    ### 
-    
+    ###
+
     ## ASIA
     addnode=singapore.grcnode.co.uk # Singapore
     addnode=grcnode04.neuralminer.io # Republic of Korea
-    
+
     ## EUROPE
     addnode=by.gridcoin.pl # Belarus
     addnode=tarmoilves.eu # Estonia
@@ -39,7 +39,7 @@ node.gridcoin.us add" (without quotes).
     addnode=gridcoins.org # United Kingdom
     addnode=london.grcnode.co.uk # United Kingdom
     addnode=gridcoin.ddns.net # United Kingdom
-    
+
     ## NORTH AMERICA
     addnode=quebec.gridcoin.co.il # Canada
     addnode=seeds.gridcoin.ifoggz-network.xyz # Canada
@@ -69,7 +69,7 @@ TESTNET CLIENTS ONLY:
     addnode=vancouver01.gridcoin.ifoggz-network.xyz
     addnode=toronto01.gridcoin.ifoggz-network.xyz
     addnode=test.grcpool.com
-    addnode=testnet.grcnode.co.uk 
+    addnode=testnet.grcnode.co.uk
     addnode=testnet.dihelix.com
     addnode=ormgas.com
     addnode=gridcoin.ddns.net

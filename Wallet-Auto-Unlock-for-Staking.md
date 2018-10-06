@@ -1,6 +1,6 @@
 To make use of the auto unlock feature in the GridcoinResearch wallet:
 
-  - Click Help -\> Debug Window -\> Console
+  - Click Help -> Debug Window -> Console
 
 Pre Gridcoin Wallet version 3.7.12.0
 

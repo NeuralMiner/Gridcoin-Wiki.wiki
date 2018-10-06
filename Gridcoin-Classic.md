@@ -16,7 +16,7 @@ Classic coin for 10 Research coins.
 
 During conversion Gridcoin-Classic traded under the ticker GRCX.
 Gridcoin-Research replaced the original Classic ticker and is currently
-traded under the ticker GRC on C-Cex, Bittrex, and Poloniex.
+traded under the ticker GRC.
 
 During the 6 month conversion window the Gridcoin-Classic continued in
 an end-lifetime mode with a fixed 10 coin reward for 5 months, followed
@@ -80,7 +80,7 @@ Research Foundation Block
 
 9\. Proof Of Research Foundation Block: 340,569,880
 
-In laymans terms, this is the amount that will be distributed to our
+In layman's terms, this is the amount that will be distributed to our
 750-1250 distinct GRC holders/investors through the coin burning
 process.
 

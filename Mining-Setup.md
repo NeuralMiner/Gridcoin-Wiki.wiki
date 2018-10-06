@@ -8,11 +8,11 @@ required to receive Gridcoin.\*\*\***
 
 **Linux**
 
-Follow the [Linux Guide](http://wiki.gridcoin.us/Linux_guide)
+Follow the [Linux Guide](Linux-Guide "wikilink")
 
 **Mac**
 
-Follow the [MacOS Guide](http://wiki.gridcoin.us/OS_X_Guide)
+Follow the [macOS Guide](macOS-Guide "wikilink")
 
 **Windows**
 
@@ -30,18 +30,18 @@ follow these steps:
 
   - The installer should ask for an email address, use your BOINC email
     that you used in all projects or in the BOINC Account Manager
-    (BAM\!). If you skip this step or use the wrong email see Manual
+    (BAM!). If you skip this step or use the wrong email see Manual
     Configuration File Instructions below. Allow the wallet to
     synchronize with the network. (You can use the downloadblocks
     feature to download the latest uploaded version of the blockchain.
-    Go to Rebuild Block Chain -\> Download Blocks in the Gridcoin wallet
+    Go to Rebuild Block Chain -> Download Blocks in the Gridcoin wallet
     software.)
 
 <!-- end list -->
 
-  - \[Optional, but recommended\] Encrypt your wallet by assigning a
+  - [Optional, but recommended] Encrypt your wallet by assigning a
     password. This will prevent other people from accessing your coins
-    should they get a hold of your wallet.dat file. Go to Settings -\>
+    should they get a hold of your wallet.dat file. Go to Settings ->
     Encrypt.
 
 <!-- end list -->
@@ -59,7 +59,7 @@ follow these steps:
 
 <!-- end list -->
 
-  - Obtain a small amount (\~2000) of GRC. You can buy GRC on an
+  - Obtain a small amount (~2000) of GRC. You can buy GRC on an
     exchange, for example <https://c-cex.com/> using fiat, BTC, or
     another altcoin, or you can get a loan from an existing
     miner/researcher, for example by asking on the forum
@@ -69,7 +69,7 @@ follow these steps:
     faucets <https://gridcoin.ch/faucet.php> and
     <https://gridcoinstats.eu/faucet.php>.
 
-**Have patience\!**
+**Have patience!**
 
 It takes about 24-48 hours to get into the blockchain, and about 16
 hours after deposit for incoming GRC to "mature". Keep your wallet fully
@@ -90,29 +90,29 @@ do the following things:
     the latest version.
   - Make sure you are in team Gridcoin in all BOINC projects that you
     wish to be rewarded with Gridcoin.
-  - Make sure at least one of those projects has RAC \> 100, which means
+  - Make sure at least one of those projects has RAC > 100, which means
     your Recent Average Credit within BOINC system is at least 100.
   - Check that you have waited for at least 48 hours to let the BOINC
     statistics populate.
   - Check your wallet contains a few GRC at least for 16 hours.
   - Check to make sure your wallet has been encrypted, fully unlocked,
     and a "beacon" has been sent.
-  - In the Gridcoin Wallet, open Help -\> Debug Window -\> Console.
-    Enter ‘getmininginfo’. If your wallet has entered the blockchain,
+  - In the Gridcoin Wallet, open Help -> Debug Window -> Console.
+    Enter `getmininginfo`. If your wallet has entered the blockchain,
     you will see ‘staking: true’. If you don’t see this, then your
     wallet has not been processed by the blockchain.
-  - Enter ‘list rsa’ in the debug console (Help -\> Debug Window -\>
+  - Enter `list rsa` in the debug console (Help -> Debug Window ->
     Console). If everything is working, then below “Payment Window: 14”
     you should see a list of CPID, Magnitude, Payment Magnitude, Daily
     Paid/Owed, and others. If nothing appears below Payment Window, then
     your CPID (from BOINC) has not been incorporated into the
     Blockchain.
-  - Enter ‘list cpids’ in the debug console. This will show a list of
+  - Enter `list cpids` in the debug console. This will show a list of
     projects that your CPID is attached to and your RAC. If “CPID Valid”
     is false, then either you have not joined the Gridcoin team, the
     BOINC project is not whitelisted, your RAC is too low, or your CPID
     has not otherwise been connected with your wallet.
-  - Enter ‘execute beaconstatus’ to see if your beacon is in the Neural
+  - Enter `beaconstatus` to see if your beacon is in the Neural
     Network.
 
 Manual Configuration Instructions:
@@ -130,25 +130,25 @@ Manual Configuration Instructions:
   - Step 3: Edit the .conf to include the following lines:
 
 > <code> email=boincuser@email.address
-> 
+>
 > addnode=node.gridcoin.us (full, updated list here:
 > <http://wiki.gridcoin.us/List_of_Addnodes>) </code>
 
 > If your BOINC data folder is not in the default path, you need to
 > specify its location in the .conf file also. The following are
 > examples of a non-default path.
-> 
+>
 > Windows example (*The double backslashes are necessary, especially at
 > the end of the path.*):
-> 
-> boincdatadir=D:\\\\ProgramData\\\\BOINC\\\\
-> 
-> boincappdir=C:\\\\Program Files\\\\BOINC\\\\
-> 
+>
+> boincdatadir=D:\\ProgramData\\BOINC\\
+>
+> boincappdir=C:\\Program Files\\BOINC\\
+>
 > Linux example (*Notice the trailing slash here.*):
-> 
+>
 > boincdatadir=/var/lib/boinc-client/
-> 
+>
 >   -   
 >     Note: Email address must match address used on BOINC projects or
 >     you will not receive credit.

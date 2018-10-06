@@ -61,8 +61,8 @@ actually complements the security of the Proof-of-Stake system.
   - [Linux Guide (Build & Installation)](Linux-Guide "wikilink")
   - [Linux Guide (arm) (Build &
     Installation)](Linux-Guide-on-ARM-Devices "wikilink")
-  - [MacOS Guide (App download, Compile, &
-    Configuration)](MacOS-Guide "wikilink")
+  - [macOS Guide (App download, Compile, &
+    Configuration)](macOS-Guide "wikilink")
   - [Release Info
     (Github)](https://github.com/gridcoin-community/Gridcoin-Research/releases)
   - [Current BOINC Whitelist](Current-BOINC-Whitelist "wikilink")
@@ -86,7 +86,6 @@ actually complements the security of the Proof-of-Stake system.
 ## Related topics
 
   - [BOINC](BOINC "wikilink")
-  - [Comparison to CureCoin](Comparison-to-CureCoin "wikilink")
 
 ## Metrics
 
@@ -147,9 +146,9 @@ scientific computations instead of securing the blockchain.
 
 ## Official Resources
 
+  - Website: <https://gridcoin.us/>
   - [Volunteers, Roles &
     Privileges](Volunteers,-Roles,-&-Privileges "wikilink")
-  - Website: <https://gridcoin.us/>
   - BOINCstats:
     <https://boincstats.com/en/stats/-1/team/detail/118094994/overview>
   - Gridcoinstats: <https://gridcoinstats.eu/>
@@ -239,13 +238,13 @@ scientific computations instead of securing the blockchain.
       - Reddit: <https://reddit.com/r/gridcoin>
       - Reddit (ru): <https://reddit.com/r/russiangridcoin>
       - Rocket.Chat: <https://chat.gridcoin.io/channel/general>
-      - IRC: \#gridcoin (must be registered with NickServ) on Freenode
-        or
-        <https://kiwiirc.com/client/irc.freenode.net:6697/#gridcoin-help>
       - Gridcoin Telegram: <https://t.me/gridcoin>
       - Discord: <https://discord.me/page/gridcoin>
       - Slack:
         <https://join.slack.com/t/teamgridcoin/shared_invite/enQtMjk2NTI4MzAwMzg0LTUzMmY0YjdiNzYxYzQ0MDc3MGE1NjQ3Nzg2NWMzZTUzMjAwZjdhMWI1YWUzMDE4YzQyZjVjMjMzOTc1M2RmMmM/>
+      - IRC: #gridcoin (must be registered with NickServ) on Freenode
+          or
+          <https://kiwiirc.com/client/irc.freenode.net:6697/#gridcoin-help>
 
 <!-- end list -->
 
@@ -254,9 +253,7 @@ scientific computations instead of securing the blockchain.
       - YouTube:
         <https://www.youtube.com/c/GridcoinNetwork>
       - Tumblr: <https://gridcoin.tumblr.com/>
-      - Google+: <https://plus.google.com/+GridcoinOfficial>
       - Facebook: <https://facebook.com/gridcoins>
-      - ItsMyURLs: <https://itsmyurls.com/gridcoin>
 
 <!-- end list -->
 

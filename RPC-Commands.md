@@ -37,7 +37,7 @@ gridcoinresearchd COMMAND may do the trick.
 
   - list magnitude
       - List magnitude (and more) for every CPID the network knows.
-      - Here is the list of info shown for every cpid:
+      - Here is the list of info shown for every CPID:
           - CPID
           - Magnitude
           - Payment Magnitude

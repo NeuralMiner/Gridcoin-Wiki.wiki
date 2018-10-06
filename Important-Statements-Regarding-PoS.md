@@ -1,25 +1,25 @@
-1\) For all blocks: Reject any block with an invalid CPID. We already
+1) For all blocks: Reject any block with an invalid CPID. We already
 have a good function for that and its necessary for us to even EXIST.
-(That already ensures the CPID is genuine and has team gridcoin on it
+(That already ensures the CPID is genuine and has team Gridcoin on it
 when the user signed up).
 
-2\) Only verify the magnitude on unconfirmed network blocks (so we
+2) Only verify the magnitude on unconfirmed network blocks (so we
 really only need 6 confirms for the Magnitude). We'll standardize the
 magnitude so the value in the block will always equal the value verified
 - so that will make it simple.
 
-3\) For old blocks (with more than 6+ confirms) we dont need to verify
-the Magnitude with netsoft - so that solves the efficiency problem.
+3) For old blocks (with more than 6+ confirms) we don't need to verify
+the Magnitude with Netsoft - so that solves the efficiency problem.
 
 The only downside to this is new blocks will cause sort of a small delay
 when being accepted but I think we can ensure that is on the background
 thread so the user wont notice. I think that solves all of the block
 acceptor problems using single magnitudes. We will still have to ensure
 no block is accepted where it results in a POR total average daily
-payout \*BY CPID\* \> the cpid magnitude \* 1 : this is important since
+payout \*BY CPID\* \> the CPID magnitude \* 1 : this is important since
 a user can run stake on multiple machines with one CPID. So to
 summarize, this last rule is the big one that needs to be verified that
-it works properly. Im not as concerned about the top 3 - if the client
+it works properly. I'm not as concerned about the top 3 - if the client
 is syncing, we can tell they are out of sync when the last block is over
 an hour old (to the node itself) - we'll make that part of the check for
 rules 1-3. For the final rule, we have consensus issues to deal with.

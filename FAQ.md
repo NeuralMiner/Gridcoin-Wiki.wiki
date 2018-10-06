@@ -23,7 +23,7 @@ itself out.
 
 The reason for this is most likely that you have to resend your beacon,
 which should be done every 6 months. For this either unlock your wallet
-so that it sends automatically or type 'execute advertisebeacon' in the
+so that it sends automatically or type `advertisebeacon` in the
 console.
 
 # Gridcoin & Science
@@ -52,20 +52,17 @@ BOINC has been rewarding scientific work units in a credit system since
 credits than appropriate, it only affects the inner project competition.
 The maximum share of new Gridcoins for this project stays the same
 percentage (subject to number of total projects). And projects can be
-blacklisted by blockchain vote.
+removed by a blockchain vote.
 
 Security in Gridcoin is derived from Blackcoin's industry-leading
-Proof-of-Stake. This has been further developed into Proof-of-Research,
-which cryptographically secures a minting process in which nodes
-asymmetrically sign BOINC work units as approved by distributed BOINC
-credit nodes.
+Proof-of-Stake.
 
 # Mining (Research)
 
 ## How do I start mining?
 
 First, [Get some coins](Get_some_coins "wikilink"), then see [Mining
-setup](Mining_setup "wikilink").
+setup](Mining-Setup "wikilink").
 
 ## My CPID is not in the neural network, What do I do?
 
@@ -82,19 +79,18 @@ passphrase (make it LONG, a password manager like KeePass is
 recommended) and then unlock it with "for staking only" UNticked.
 
 Next, go to Help -\> Debug Window, go to the Console tab and type
-"execute advertisebeacon" without the quotes.
+`advertisebeacon` without the quotes.
 
 This will (if successful) send a small transaction at the cost of
 -0.00011 GRC. This should add your CPID with the next superblock.
 
-To see if your CPID is included, go to the Console and type "execute
-beaconreport". If your CPID is present, sync the Neural Network by
-typing "execute syncdpor2" in the Console. If successful, the output
+To see if your CPID is included, go to the Console and type `beaconreport`. If your CPID is present, sync the Neural Network by
+typing `syncdpor2` in the Console. If successful, the output
 should be '"syncing": 1'.
 
 If your CPID is not included, wait for the next superblock. In case your
 CPID isn't included after a few superblocks, try resending your beacon
-("execute advertisebeacon").
+(`advertisebeacon`).
 
 Lock your wallet again, but this time unlock it with "for staking only"
 ticked.
@@ -104,7 +100,7 @@ ticked.
 This depends on several factors. You must have some coins to begin with,
 some have started with as few as 100 coins. You must send a "beacon",
 this is how your information is populated into the Neural Network which
-controls payments, see [Mining setup](Mining_setup "wikilink"). You must
+controls payments, see [Mining setup](Mining-Setup "wikilink"). You must
 have over 100 RAC on at least 1 whitelisted BOINC project before you can
 send a beacon to receive Research credit. After your CPID is in the
 Neural Network, all research credits you earn will accrue in a "savings
@@ -114,7 +110,7 @@ earned.
 
 ## Is it true that someone would not lose reward if blocks are created on a fork?
 
-YES\! If you find a block on a fork your "owed" balance will be reduced
+YES! If you find a block on a fork your "owed" balance will be reduced
 on that fork but it won't be reduced on the main block chain because
 that block wasn't really found by you on that fork. So once you sync
 back up with the main chain you will see the block you found change to
@@ -135,11 +131,11 @@ BOINC email address if it is empty:
 `email=YourBoincEmail`  
 `addnode=node.gridcoin.us`
 
-These lines should already suffice. Else, find more at [gridcoinresearch
-config
-file](gridcoinresearch_config_file "wikilink")
+These lines should already suffice. Else, find more at [GridcoinResearch
+Config
+file](Gridcoinresearch-Config-File "wikilink")
 
-## I did a 'list rsa' to find out how much reward I can expect from PoR. What does it tell me?
+## I did a `rsa` to find out how much reward I can expect from PoR. What does it tell me?
 
 *This information is partly outdated and will be updated once the
 Research Age feature is live. This should be the case in the end of
@@ -206,7 +202,7 @@ project total RAC within team Gridcoin. Be aware that BOINC RAC is
 measured weekly, with the most recent week being higher weighted, the
 next week being weighted at half of the recent week and so on, it
 therefore takes a number of weeks of consistent BOINC work on a
-specified project, for RAC to increse to sustainable levels.
+specified project, for RAC to increase to sustainable levels.
 
 Have a look here:
 <http://www.gridresearchcorp.com/gridcoin/?result&t=Whitelisted_Project_Leaderboard>
@@ -222,7 +218,7 @@ constant work unit (WU) flow.
 Try different projects and see whether your hardware can keep up a high
 magnitude. You can review your outcome magnitude in the Neural Network.
 Go to Advanced -\> Neural Network and search for your CPID. Then you can
-double click to drill into your paticipation or have a look here:
+double click to drill into your participation or have a look here:
 <http://www.gridresearchcorp.com/gridcoin/?result&t=CPID_Leaderboard>
 
 Anyway, if you like a project you should support it, to keep the BOINC
@@ -248,12 +244,11 @@ which you can find here:
 The stake reward is calculated by two combined
 algorithms.
 
-`Proof of Stake rewards based on an annual interest rate. An interest block contains only interest and occures when you are fully paid in your research or an investor without research activity.`  
+`Proof of Stake rewards based on an annual interest rate. An interest block contains only interest and occurs when you are fully paid in your research or an investor without research activity.`  
 `Proof of Research rewards for BOINC contribution, though research activity. A PoR block is a combined payment of interest and research reward.`
 
 Have a look here for the current interest rate which will be fixed after
 October 2015 at 1.5% -\>
-<http://wiki.gridcoin.us/Proof-of-Research#Proof-of-Research_Reward_Schedule>
 
 ## The wallet says "Not Staking because you don't have mature coins" , how long does it take for coins to mature?
 
@@ -291,13 +286,13 @@ process).
 
 ## Do I have to leave my wallet unencrypted to be able to stake?
 
-Well, if you encrypt your wallet and enter "walletpassphrase
-\[passphrase\] 86400", that would unlock it for 24 hours for staking.
+Well, if you encrypt your wallet and enter `walletpassphrase
+\[passphrase\] 86400`, that would unlock it for 24 hours for staking.
 Alternatively to auto-unlock for staking when you start Gridcoin see:
 <http://wiki.gridcoin.us/Wallet_Auto-unlock_for_staking>
 
 Your wallet file remains encrypted and since you do not have to enable
-external rpc access for mining anymore, it's safe aside from physical
+external RPC access for mining anymore, it's safe aside from physical
 access or perhaps memory leakage.
 
 ## Can I stake with encrypted wallet?
@@ -327,7 +322,7 @@ to unlock only for staking type
 Also there is an autounlock feature. You need to encrypt your password
 and set a line in config....
 
-to encrypt your passwort type
+to encrypt your password type
 
 `execute encrypt YourPassPhrase`
 
@@ -349,8 +344,8 @@ only.
 ## Choosing BOINC projects: In BOINC, is there still a defined whitelist of "projects" or can we use any project now that has Gridcoin as a Team Name?
 
 Running "list projects" in console will list all the whitelisted
-projects you could possibly contribute to that would help your gridcoin
-research
+projects you could possibly contribute to that would help your Gridcoin
+Research
 wallet.
 
 ## If it says "non participating project" does that mean that they aren't accepted for Gridcoin purposes?
@@ -380,7 +375,7 @@ machine (press "Update" in the BOINC software when a project which shows
 0 contribution is
 selected).
 
-## BOINC: For our accounts, we used to have to use our gridcoin address as our usernames for those accounts. Is that the case still, and if so, should we change our address info over to the "new" client addresses? Like under BAM/Boinc Stats, our stats/info isn't searchable via e-mail address but is via username. Just wondering what we can/should use for going forward.
+## BOINC: For our accounts, we used to have to use our Gridcoin address as our usernames for those accounts. Is that the case still, and if so, should we change our address info over to the "new" client addresses? Like under BAM/BOINC Stats, our stats/info isn't searchable via e-mail address but is via username. Just wondering what we can/should use for going forward.
 
 Changing your BOINC name to a Gridcoin Address is not needed anymore.
 Now just set "email=" in the gridcoinresearch.config file, ensure you
@@ -396,13 +391,13 @@ project is then added or deleted from the dynamic whitelist.
 As far as hardware requirements, projects should be able to run on both
 64 and 32 bit OSes. Some BOINC projects are limited to architecture. We
 definitely need a set of guidelines to follow before adding a project to
-the whitelist. It is favourable to choose projects that are accessible
+the whitelist. It is favorable to choose projects that are accessible
 to the masses.
 
 ## How do I delete a project from my list of CPIDs?
 
 We used to support detaching but a vote was made to calculate magnitude
-on every project you still have valid rac on; so GRC does not support
+on every project you still have valid RAC on; so GRC does not support
 detaching projects (it was supposed to prevent gaming the system). There
 is no difference if you score 0 on a projects, as all are taken into
 account equally.
@@ -420,7 +415,7 @@ the projects you are participating in when entering "*list cpids*" to
 the debug console of the wallet (Help -\> Debug Window -\> Console). It
 may take 24-48 hours for new accounts to be populated.
 
-If you then type "*list rsa*" you will see your Research Savings Account
+If you then type `rsa` you will see your Research Savings Account
 which displays, among other information of your research status, what
 you are owed. This is the payment you can expect within the near
 future.
@@ -441,14 +436,14 @@ during any one minute to stake. When diff is @20, it means 20 miners
 were on-line that minute with solutions, so diff is rising to keep
 emission steady.
 
-Its very similar to PoW diff. The big advantage we have in this version
+It's very similar to PoW diff. The big advantage we have in this version
 with PoR is we can accommodate thousands of new miners without seizing
 the chain with the RSA (Research Savings Account) and the 90 seconds
 block times.
 
 ## What does stake weight mean?
 
-The personal stake weight it how many coins are eligibile for staking \*
+The personal stake weight it how many coins are eligible for staking \*
 coin age for your node.
 
 The network stake weight is the sum of coin age mined in the last 72
@@ -459,9 +454,9 @@ blocks by the network.
 The RSA is the "Research Savings Account" that keeps track of your
 overall owed amount.
 
-## What command to get rsa using the headless wallet?
+## What command to get RSA using the headless wallet?
 
-list rsaweight gives the value the client will use when it forwards the
+`rsaweight` gives the value the client will use when it forwards the
 block.
 
 ## How to call commands when starting Gridcoin Wallet on Windows?
@@ -538,7 +533,7 @@ ref:
 The quick and easy way.
 
 1.  Close your client and rename wallet.dat to wallet.bak
-2.  Start client. Once started, click recevie coins and see your 1st
+2.  Start client. Once started, click receive coins and see your 1st
     address and copy the address down.
 3.  Close client and rename wallet.dat to somethingelse.bak
 4.  Rename wallet.bak to wallet.dat
@@ -600,7 +595,7 @@ for sync problem if it didn't work.
 
 ## How could I test whether I am in sync with the network?
 
-Compare your highest blocknumber with the one listed at
+Compare your highest block number with the one listed at
 <http://www.gridresearchcorp.com/gridcoin/>
 
 When the explorer is clearly ahead of you (\> 9 blocks) and increasing
@@ -673,56 +668,9 @@ Gridcoin Foundation and can no longer be claimed.
 
 # Development
 
-## Where can I find mirrors of documentation?
+## Where can I find the source?
 
-Also if you would like to catch up on everything the wiki's are starting
-to get populated nicely and have a lot of in depth information that is
-easy to read all in one place:
-
-Primary: <http://wiki.gridcoin.us/Main_Page>
-
-Mirror 1: <http://coinwiki.info/en/Gridcoin>
-
-Mirror 2: <http://coinwik.org/GridCoin>
-
-find old classic FAQ contents at:
-<http://gridcoin.us/guides/Misc/FAQ.htm>
-
-## Where can I find source?
-
-<https://github.com/gridcoin/Gridcoin-master>
-
-<https://github.com/gridcoin/Gridcoin-Research>
-
-## What does the version number long tail comprise?
-
-Oh someday we will have all this consolidated :) Help -\> About shows
-the Registered .NET version (used occasionally when we break out a new
-.net feature) so its still important to know - currently .net release
-337. Help -\> Debug shows the Gridcoin Release major version and product
-name followed by a hyphen and the minor version integer. The minor
-version is the "-130". The minor version allows me to release small
-features without breaking compatibility....
-Rob
-
-## How does internal ticket system work?
-
-` a. In Tickets, the system will ask you for a password. The password is not shared with anyone or ever transmitted over the network.`  
-`    Tickets will store the pass in your gridcoinresearch.conf automatically under TicketPassword.`  
-` The system will hash your Handle and TicketPassword into a security key. Any item you add to a ticket (a ticket history item Or an attachment) will be hashed with the security hash key and a security guide will`  
-` be stored automatically with every item. If you change your password, all items updated by you will turn red. I have no way to fix that at this time.`  
-` The GridcoinSecurity.dll has security built in (based on classic technology) that makes it almost impossible to steal a hash from the user table or a security hash (since these are one time use hashes).`  
-` All attachments will be marked unsafe unless signed with the correct security hash.`  
-` Empty passwords are treated as unsafe.`
-
-` b.  In the ticket history for each ticket, each item is authenticated based on the security hash keys.  If an item is Red, the item could not be confirmed to be from the submitted by user id.  `  
-`     If the item is green, it is confirmed to be from the authenticated submitted by user.`
-
-` c.  If you click on an attachment that is unsafe (based on submitted by being unconfirmable), the attachment will not open and you will receive a security hash error.`
-
-` d.  If you click on an attachment by a confirmed sender, the attachment will open.`
-
-` e.  Added "Updated by" on the view page - related to each historical row (used to figure out who forwarded the message for that historical row).`
+<https://github.com/gridcoin-community/Gridcoin-Research>
 
 ## How could I participate in testnet?
 
@@ -762,24 +710,24 @@ stakeable coins are mature.
 
 3\) The wallet has to be fully unlocked (untick "for staking only")
 until it automatically sends a beacon. You can force the wallet to do so
-once it recognizes your CPID. Go to the debug console and do execute
-advertisebeacon force.
+once it recognizes your CPID. Go to the debug console and do
+`advertisebeacon force`.
 
-4\) Once \#3 is fulfilled, that node should be in the Neural Network
+4\) Once #3 is fulfilled, that node should be in the Neural Network
 within 12 hours.
 
 Check the balance first and see how long the node has been online. Let
 the wallet run as often as you
 can.
 
-## How to get out of the loop of cycling appcrashes (Microsoft Visual C++ Runtime Library Assertion failed)?
+## How to get out of the loop of cycling app crashes (Microsoft Visual C++ Runtime Library Assertion failed)?
 
 Delete the content of the folder called 'txleveldb' in
 %appdata%\\Roaming\\GridcoinResearch and restart. Once your wallet is
 up, you have connections and its synching use download blocks
 feature.
 
-## I can't rebuild block chain as it stays at 0 blocks, and clicking download blocks doesn't help\!
+## I can't rebuild block chain as it stays at 0 blocks, and clicking download blocks doesn't help!
 
 Try doing this from command prompt as administrator: grcrestarter
 downloadblocks

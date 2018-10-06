@@ -1,17 +1,17 @@
 ## Default gridcoinresearch.conf location
 
     Windows:  %AppData%\GridcoinResearch\
-    
+
     Linux:    ~/.GridcoinResearch/
-    
-    MacOS:    /Users/USERNAME/Library/Application Support/GridcoinResearch/
+
+    macOS:    /Users/USERNAME/Library/Application Support/GridcoinResearch/
 
 ## Testnet
 
 Note: It is not supported to enter *testnet=1* flag into configuration
 file. It *must* be specified on the command line in the form of
 *-testnet* argument. Keyword testnet in configuration file has undefined
-behaviour. See [Testnet](Testnet "wikilink") for more
+behavior. See [Testnet](Testnet "wikilink") for more
     information.
 
 ## Basic Configuration File
@@ -20,14 +20,13 @@ behaviour. See [Testnet](Testnet "wikilink") for more
     #################### Example gridcoinresearch.conf file #####################
     #############################################################################
     ##
-    ## For further details on this configuration file please see:
-    ## http://wiki.gridcoin.us/Gridcoinresearch_config_file
+    ## For further details on this configuration file please see [Testnet](Testnet "wikilink")
     ##
     ## Default gridcoinresearch.conf location:
     ##
     ##  Win:   %AppData%\GridcoinResearch\
     ##  Linux: ~/.GridcoinResearch/
-    ##  MacOS: /Users/USERNAME/Library/Application/Support/GridcoinResearch/
+    ##  macOS: /Users/USERNAME/Library/Application/Support/GridcoinResearch/
     ##
     ## Single # lines are commands, remove the # in Front of the Command to use it
     ## Double ## lines are comments
@@ -35,57 +34,56 @@ behaviour. See [Testnet](Testnet "wikilink") for more
     #############################################################################
     ####################### Required Settings (All OS's) ########################
     #############################################################################
-    
-    ## Community provided list of addnodes available at
-    ## http://wiki.gridcoin.us/List_of_Addnodes
+
+    ## Community provided list of addnodes available at [List of Addnodes](List-of-Addnodes "wikilink")
     #~~~~~Copy & Paste Addnodes here~~~~~
-    
-    
+
+
     #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    
+
     ## BOINC account settings, i.e. your BOINC CPID & E-Mail
     ## Use INVESTOR for Investor or Pool Mining
     PrimaryCPID=INVESTOR
     email=INVESTOR
-    
+
     ## Port 32749/TCP required for Inbound Connections
     ## (Not required but highly recommended)
     listen=1
-    
+
     ## Required for Headless set-ups
     #daemon=1
-    
+
     #############################################################################
     ############# RPC Settings for Remote Access and Headless Users #############
     ############ Warning: Set a Good Password and Secure Your System ############
     #############################################################################
-    
+
     #server=1
     #rpcallowip=127.0.0.1
     #rpcallowip=<IP Address of Remote System>
     #rpcport=<Port for RPC Communication>
     #rpcuser=<A Username for RPC>
     #rpcpassword=<A GOOD Password for RPC>
-    
+
     #############################################################################
     ######################## Optional BOINC settings ############################
     ########### (Required if BOINC installed to non-default location) ###########
     #############################################################################
-    
-    ## Windows (Note the double backslashes are neccessary)
+
+    ## Windows (Note the double backslashes are necessary)
     #boincdatadir=C:\\ProgramData\\BOINC\\
-    #boincappdir=C:\\Program Files\\BOINC\\ 
-    
+    #boincappdir=C:\\Program Files\\BOINC\\
+
     ## Linux
     #boincdatadir=/var/lib/boinc-client/
-    
-    ## MacOS
+
+    ## macOS
     #boincdatadir=/Library/Application Support/BOINC Data/
-    
+
     #############################################################################
     ######################## Optional Network settings ##########################
     #############################################################################
-    
+
     ## Maximum number of inbound+outbound connections.Default 125
     maxconnections=125
     ## Maximum number of outbound connections.Default 8
@@ -97,15 +95,15 @@ behaviour. See [Testnet](Testnet "wikilink") for more
 
 ## Addnodes
 
-The list of Addnodes you provide are the nodes that your client will
+The list of addnodes you provide are the nodes that your client will
 attempt to establish outbound connections with. The basic configuration
 file does not include addnodes. A full current list of addnodes can be
-found [List of Addnodes](List_of_Addnodes "wikilink")
+found [List of Addnodes](List-of-Addnodes "wikilink")
 
 If your system fails to sync, check your [List of
-Addnodes](List_of_Addnodes "wikilink") against the current list.
+Addnodes](List-of-Addnodes "wikilink") against the current list.
 
-Ensure you dont have an addnode=your own ip, or you will end up banning
+Ensure you don't have an addnode=your own ip, or you will end up banning
 yourself (because when the node sends itself the first message, the
 local time is far enough off of the network time (which it does not know
 yet) so it will ban itself.
@@ -142,7 +140,7 @@ debug2.log.
 
 If you lose disk space you can set debug=false in the config file and
 delete your debug.log. After version 3.3.0.8 Gridcoin shrinks its
-debug.logs every time you boot down to about 150k, so it should
+debug logs every time you boot down to about 150k, so it should
 technically stay very manageable from this point forward.
 
 **debug2=true**

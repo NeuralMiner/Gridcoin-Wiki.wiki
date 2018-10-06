@@ -1,25 +1,25 @@
 ## Setting up the core system
 
-First of all you need a running ubuntu version on your RaspberryPi 2
+First of all you need a running ubuntu version on your Raspberry Pi 2
 
 You can use the Image from here
 <http://www.finnie.org/software/raspberrypi/2015-04-06-ubuntu-trusty.zip>
 The next steps are a summary from the [original how
-to](https://wiki.ubuntu.com/ARM/RaspberryPi) for setting up your sd
+to](https://wiki.ubuntu.com/ARM/RaspberryPi) for setting up your SD
 card.
 
 The image is without ssh so if you want to work remotely on the RPI you
 need to install it first with
 
-``` 
- sudo apt-get install openssh-server 
+```
+ sudo apt-get install openssh-server
 ```
 
-The next step is needed, when you are using a sd card which is bigger
-then 4gb. There is no automated script for using the whole space. You
+The next step is needed, when you are using an SD card which is bigger
+then 4GB. There is no automated script for using the whole space. You
 need to run the following commands:
 
-``` 
+```
  sudo fdisk /dev/mmcblk0
 ```
 
@@ -44,7 +44,7 @@ yourself. I highly recommend using the pre-compiled binaries. This makes
 it quick and easy to get new versions through the regular apt-get
 updating process of Ubuntu. Instructions for adding the Ubuntu PPA are
 at
-[Linux\_Downloads\_(pre-compiled)](Linux_Downloads_\(pre-compiled\) "wikilink").
+[Linux Downloads)](Linux-Downloads "wikilink").
 If you do this, then you can skip down to the Creating the Config File
 section.
 
@@ -61,7 +61,7 @@ To be able to compile, you need to tweak the source until it is updated
 in the git repo. First of all, get the source.
 
     cd ~
-    git clone https://github.com/gridcoin/Gridcoin-Research
+    git clone https://github.com/gridcoin-community/Gridcoin-Research
 
 NOTE: If you already have Gridcoin, do this:
 
@@ -74,7 +74,7 @@ If you have trouble updating source from git:
 
 After downloading the source we go into tweaking it.
 
-``` 
+```
  nano Gridcoin-Research/src/curlbuild.h
 ```
 
@@ -91,30 +91,22 @@ The compiling will take some time. When its finished you find the
 ***gridcoinresearchd*** in the src/ folder. Do the following steps.
 
     strip gridcoinresearchd
-    
+
     sudo install -m 755 gridcoinresearchd /usr/bin/gridcoinresearchd
-    
+
     mkdir ~/.GridcoinResearch
-    
+
     cd ~/
-    
+
     chmod 700 .GridcoinResearch
-    
+
     cd .GridcoinResearch
 
 ## Creating config file
 
     nano ~/.GridcoinResearch/gridcoinresearch.conf
 
-Copy and paste the following into the file:
-
-    email=<your email, must match your BOINC projects>
-    server=1
-    daemon=1
-    rpcallowip=127.0.0.1
-    rpcuser=<username (anything you want, does not need to match BOINC)>
-    rpcpassword=<password (anything you want, does not need to match BOINC)>
-    addnode=node.gridcoin.us
+[Creating config file](Gridcoinresearch-Config-File "wikilink").
 
 If you chose the "nano" command line editor, press ***CTRL+O*** to write
 the file information, and then ***CTRL+X*** to exit. For any other
@@ -160,7 +152,7 @@ the link. In the future, I hope it will be posted regularly in a more
 central location.
 
 Stop your client. Uncompress the file to obtain a bootstrap.dat file and
-place it in \~/.GridcoinResearch . Start your client. It will ingest the
+place it in ~/.GridcoinResearch . Start your client. It will ingest the
 file and create a blk0001.dat file. When it is completed, it will rename
 bootstrap.dat to bootstrap.old and continue with its startup. The
 bootstrap.old file can be deleted.
@@ -171,7 +163,7 @@ If you get the error
 
     terminate called after throwing an instance of 'std::runtime_error'
       what():  locale::facet::_S_create_c_locale name not valid
-    Aborted 
+    Aborted
 
 you need to
 

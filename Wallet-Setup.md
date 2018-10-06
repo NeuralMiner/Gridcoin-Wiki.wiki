@@ -1,4 +1,4 @@
-# Setting up the Gridoin-Research Wallet
+# Setting up the Gridcoin-Research Wallet
 
 Setting up your wallet is the first thing on your list of things to do
 when you start with a new asset. This How-to page will go trough the
@@ -39,18 +39,4 @@ complete we need to set up the wallet with some basic settings to make
 it work with the network. We do this by editing the
 gridcoinresearchd.conf file located in the folder
 
-`%APPDATA%/`
-
-### Linux
-
-# For Advanced Users
-
-## Running multiple wallets on the same chain and system
-
-# Summary
-
-Summary of this...
-
-# Continue with setting up Gridcoin Mining
-
-To do mining, read this document....
+`%APPDATA%`

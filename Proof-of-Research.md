@@ -22,7 +22,7 @@ Proof-of-Research was finally released on October 11th, 2014.
 POS](Important_Statements_regarding_POS "wikilink")
 
 Looking for help? Find all necessary aspects in our
-[FAQ](FAQ "wikilink")\!
+[FAQ](FAQ "wikilink")!
 
 ## Proof-of-Stake
 
@@ -77,7 +77,7 @@ Zerocash](http://zerocoin.org/_Zerocash "wikilink") protocol, a process
 enabling anonymous transactions. For now this feature has been disabled
 from the wallet. Potentially this could be used in Gridcoin to guarantee
 that BOINC accounts cannot be tracked and as a result
-hijacked<sup>\[additional information needed\]</sup>.
+hijacked<sup>[additional information needed]</sup>.
 
 BOINC participation is not required to receive a PoS payment. A wallet
 that is not associated with a BOINC account is called an Investor.
@@ -87,8 +87,8 @@ that is not associated with a BOINC account is called an Investor.
 To prove contribution of [BOINC](BOINC "wikilink") work, a Researcher
 installs the [BOINC](BOINC "wikilink") software on their PC. They then
 choose a project from the [Current BOINC
-Whitelist](Current_BOINC_Whitelist "wikilink"). Only projects from the
-[Current BOINC Whitelist](Current_BOINC_Whitelist "wikilink") will yield
+Whitelist](Current-BOINC-Whitelist "wikilink"). Only projects from the
+[Current BOINC Whitelist](Current-BOINC-Whitelist "wikilink") will yield
 a reward. The whitelist is updated regularly. The Researcher registers
 at the project with their email and is granted a CPID (cross project
 identifier), which keeps track of their unique credits. If the system is
@@ -114,7 +114,7 @@ Credit (RAC). RAC consists of a daily acquired credits average.
 calculation in the decay function`
 
 This means that credits older than a week are only weighted half as
-much. When `t=0`(during the first acquistion of credits) `RAC=Credits`.
+much. When `t=0`(during the first acquisition of credits) `RAC=Credits`.
 It is difficult to calculate an accurate prognosis for RAC, since
 credits tend to be payed out sporadically.
 
@@ -128,7 +128,7 @@ Multiplier`
 NRAC is the Average of RAC included in the blocks that have so far been
 mined with RAC from a single project. If no block has been found so far
 for this Project, a reward of 30 will be granted for every block. If the
-calculated reward is is greater than the current maximum block subsidy,
+calculated reward is greater than the current maximum block subsidy,
 the overflow is stored in the RSA. The payout is delivered as soon as a
 Proof-of-Stake Block has been found by a researcher. The factor 100
 ensures that the Researcher's RAC is greater than 100 before he receives
@@ -152,12 +152,12 @@ Proof hash of Blackcoin, Gridcoin introduces the hash of the BOINC email
 together with the distributed client public key, which is used to
 calculate the
 [CPID](https://boinc.berkeley.edu/wiki/Cross-project_identification).
-This is called the [CPID hashing
-algorithm](CPID_hashing_algorithm "wikilink"). While the CPID is public,
+This is called the CPID hashing
+algorithm. While the CPID is public,
 it cannot be used, or even stolen by another user, since he also needs
 the email for that, which only has its hashed value stored. Any invalid
 CPID is rejected, meaning that the CPID needs to be genuine, and the
-user has signed up with team gridcoin. The user's magnitude is verified
+user has signed up with team Gridcoin. The user's magnitude is verified
 by parsing the XML as a 3rd party. This is described as Accuracy.
 
 The verification through Netsoft and other credit checking farms will
@@ -232,21 +232,21 @@ be before they are able to stake is 16 hours.
 ## Proof-of-Research Reward Calculation
 
   - A researcher is rewarded for their outstanding owed at a rate of
-    Research\_Age \* Magnitude \* Magnitude\_Unit.
-  - Research\_Age is the time from the last Proof-of-Research block the
+    Research_Age * Magnitude * Magnitude_Unit.
+  - Research_Age is the time from the last Proof-of-Research block the
     CPID staked in days.
-  - Magnitude\_Unit is the factor that adjusts the coin production for
+  - Magnitude_Unit is the factor that adjusts the coin production for
     1000 blocks. If coin production is low, it is increased. If coin
     production is high, it is decreased.
   - Magnitude is the sum of Project Magnitudes a CPID is running.
   - Project Magnitude is calculated in this way:
-    ((Researcher\_RAC/Team\_RAC)/Number\_Whitelist\_Projects) \* 115000
-  - Number\_Whitelist\_Projects can be found by running the command
+    ((Researcher_RAC/Team_RAC)/Number_Whitelist_Projects) * 115000
+  - Number_Whitelist_Projects can be found by running the command
     "list projects" from the wallet console which lists the projects
     that are whitelisted.
-  - Researcher\_RAC is the Recent Average Credit (RAC) for an individual
+  - Researcher_RAC is the Recent Average Credit (RAC) for an individual
     CPID.
-  - Team\_RAC is the total of all team members RAC running the project.
+  - Team_RAC is the total of all team members RAC running the project.
   - RAC is defined by BOINC, [Learn more about RAC
     here](https://boinc.berkeley.edu/wiki/Computation_credit).
 
@@ -271,7 +271,7 @@ The Magnitude Multiplier was depreciated in July 2015.
 (SumOfAllOfYourProjectWeightedMagnitudes/WhiteListedProjectCount) \*
 WhitelistedProjectsWithRACOver100**
 
-` Use command "explainmagnitude" in the console to see how your individual magnitude is calculated.`
+` Use command `explainmagnitude` in the console to see how your individual magnitude is calculated.`
 
 **SumOfAllOfYourProjectWeightedMagnitudes**
 
@@ -364,7 +364,7 @@ aspects of Gridcoin. Credit checking farms are used to secure BOINC
 credits, a BOINC hash in every Block's header is used as a point of
 reference and cryptographic proof, making rebuilding a malicious chain
 in a separate environment as difficult as with any other Proof-of-Work
-scheme, user information is being protocted as far as possible and
+scheme, user information is being protected as far as possible and
 lastly the Zerocoin/Zerocash protocol, though at the moment inactive,
 could potential provide complete user anonymity.
 
@@ -374,7 +374,7 @@ resource: <http://pool.gridcoin.us/ProfitabilityCalculator.aspx>
 ## Protocol and Architecture
 
 Gridcoin has a complex architecture that results from numerous forks
-from other crytocurrencies and trying to measure BOINC work in a secure
+from other cryptocurrencies and trying to measure BOINC work in a secure
 manner. It uses parts from source code of Bitcoin, Litecoin, Novacoin,
 Peercoin and Blackcoin for its Proof-of-Stake. This means that the
 scrypt algorithm is still used for a small proportion of Proof-of-Work,
@@ -386,6 +386,4 @@ algorithm can be reviewed in the Github Repository under
 Gridcoin-Research/src/main.cpp.
 
 Change log:
-<https://github.com/gridcoin/Gridcoin-Research/commits/master>
-
-Also: <http://wiki.gridcoin.us/Release_Info>
+<https://github.com/gridcoin-community/Gridcoin-Research/commits/master>

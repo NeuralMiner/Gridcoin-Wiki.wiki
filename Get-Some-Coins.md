@@ -21,12 +21,5 @@ You can also get some free coins from one of these faucets:
 A promotional campaign from <http://uscore.net> allows you to receive
 starter coins for free.
 
-Also, join the Gridcoin Community Hangout or Classroom, and users there
-will kindly send you some coins to get started as we all understand it
-is a necessity.
-
-Sell things for GRC on Cointopay:
-<https://cryptocurrencytalk.com/topic/38289-cointopay-sales-thread-post-your-stuff/>
-
 Sell or buy things for GRC on Reddit:
 <https://www.reddit.com/r/MarketGrid/>

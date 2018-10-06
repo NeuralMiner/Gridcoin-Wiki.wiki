@@ -49,7 +49,7 @@ Use the cryptocurrency for purchases, or exchange them with others
 All of this is free and fun. It is an exciting project that ultimately
 can help advance humanity
 
-New User Wizard for extremely simple setup\!
+New User Wizard for extremely simple setup!
 
 You do not need any special computer hardware or expensive graphic cards
 

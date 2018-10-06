@@ -59,10 +59,10 @@ is:
 `d2 = dhash(b)`  
 `d3 = dhash(c)`  
 `d4 = dhash(c)            # a, b, c are 3. that's an odd number, so we take the c twice`  
-  
+
 `d5 = dhash(d1 concat d2)`  
 `d6 = dhash(d3 concat d4)`  
-  
+
 `d7 = dhash(d5 concat d6)`
 
 where
@@ -71,8 +71,8 @@ where
 
 *d7* is the Merkle root of the 3 transactions in this block.
 
-Note: Hashes in Merkle Tree displayed in the [Block
-Explorer](Block_Explorer "wikilink") are of little-endian notation. For
+Note: Hashes in Merkle Tree displayed in the block
+explorer are of little-endian notation. For
 some implementations and
 [calculations](http://www.fileformat.info/tool/hash.htm), the bytes need
 to be reversed before they are hashed, and again after the hashing
@@ -87,7 +87,7 @@ Algorithm](http://en.wikipedia.org/wiki/Digital_Signature_Algorithm)
 ([ECDSA](http://en.wikipedia.org/wiki/Elliptic_Curve_DSA)) to sign
 transactions.
 
-For [ECDSA](ECDSA "wikilink") the secp256k1 curve from
+For ECDSA the secp256k1 curve from
 <http://www.secg.org/sec2-v2.pdf> is used.
 
 Public keys (in scripts) are given as 04 <x> <y> where *x* and *y* are
@@ -111,22 +111,21 @@ as those funds are respent.
 
 Each *input* must have a cryptographic digital signature that unlocks
 the funds from the prior transaction. Only the person possessing the
-appropriate [private key](private_key "wikilink") is able to create a
+appropriate private key is able to create a
 satisfactory signature; this in effect ensures that funds can only be
 spent by their owners.
 
-Each *output* determines which Gridcoin address (or other criteria, see
-[Script](Script "wikilink")) is the recipient of the funds.
+Each *output* determines which Gridcoin address (or other criteria) is the recipient of the funds.
 
 In a transaction, the sum of all inputs must be equal to or greater than
 the sum of all outputs. If the inputs exceed the outputs, the difference
-is considered a [transaction fee](transaction_fee "wikilink"), and is
+is considered a transaction fee, and is
 redeemable by whoever first includes the transaction into the block
 chain.
 
-A special kind of transaction, called a [coinbase
-transaction](coinbase_transaction "wikilink"), has no inputs. It is
-created by [minters](minters "wikilink"), and there is one coinbase
+A special kind of transaction, called a coinbase
+transaction, has no inputs. It is
+created by minters, and there is one coinbase
 transaction per block. Because each block comes with a reward of newly
 created Gridcoins, the first transaction of a block is, with few
 exceptions, the transaction that grants those coins to their recipient
@@ -148,8 +147,7 @@ satisfied, with which more complex operations are possible, such as
 outputs that require two ECDSA signatures, or two-of-three-signature
 schemes. An output that references a single Gridcoin address is a
 *typical* output; an output actually contains this information in the
-form of a script that requires a single ECDSA signature (see
-[OP\_CHECKSIG](OP_CHECKSIG "wikilink")). The output script specifies
+form of a script that requires a single ECDSA signature. The output script specifies
 what must be provided to unlock the funds later, and when the time comes
 in the future to spend the transaction in another input, that input must
 provide all of the thing(s) that satisfy the requirements defined by the
@@ -177,7 +175,7 @@ are encoded big endian.
 ### Message structure
 
 See
-[1](https://github.com/gridcoin/Gridcoin-Research/blob/4efc4a1abe85f69dcca4e6b95154226ba9f9ff64/src/protocol.h#L27).
+[1](https://github.com/gridcoin-community/Gridcoin-Research/blob/4efc4a1abe85f69dcca4e6b95154226ba9f9ff64/src/protocol.h#L27).
 
 | Field Size | Description | Data type  | Comments                                                                                                     |
 | ---------- | ----------- | ---------- | ------------------------------------------------------------------------------------------------------------ |
@@ -192,8 +190,8 @@ values:
 
 | Network | Magic value                                                                                                                    | Sent over wire as |
 | ------- | ------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| main    | 0x70352205 [2](https://github.com/gridcoin/Gridcoin-Research/blob/375a78e6ac50c9615d76d12583ec8b78d0471bd0/src/main.cpp#L6219) | 70 35 22 05       |
-| testnet | 0xCDF2C0EF [3](https://github.com/gridcoin/Gridcoin-Research/blob/375a78e6ac50c9615d76d12583ec8b78d0471bd0/src/main.cpp#L4920) | CD F2 C0 EF       |
+| main    | 0x70352205 [2](https://github.com/gridcoin-community/Gridcoin-Research/blob/375a78e6ac50c9615d76d12583ec8b78d0471bd0/src/main.cpp#L6219) | 70 35 22 05       |
+| testnet | 0xCDF2C0EF [3](https://github.com/gridcoin-community/Gridcoin-Research/blob/375a78e6ac50c9615d76d12583ec8b78d0471bd0/src/main.cpp#L4920) | CD F2 C0 EF       |
 
 ### Variable length integer
 
@@ -217,8 +215,8 @@ itself.
 
 | Field Size | Description | Data type                                                             | Comments                         |
 | ---------- | ----------- | --------------------------------------------------------------------- | -------------------------------- |
-| ?          | length      | [var\_int](Protocol_documentation#Variable_length_integer "wikilink") | Length of the string             |
-| ?          | string      | char\[\]                                                              | The string itself (can be empty) |
+| ?          | length      | [var_int](Protocol_documentation#Variable_length_integer "wikilink") | Length of the string             |
+| ?          | string      | char[\]                                                              | The string itself (can be empty) |
 
 ### Network address
 
@@ -228,17 +226,17 @@ message.
 
 | Field Size | Description | Data type  | Comments                                                                                                                                                                                                                                                                                                                                                                                     |
 | ---------- | ----------- | ---------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 4          | time        | uint32     | the Time (version \>= 31402). **Not present in version message.**                                                                                                                                                                                                                                                                                                                            |
-| 8          | services    | uint64\_t  | same service(s) listed in [version](#version "wikilink")                                                                                                                                                                                                                                                                                                                                     |
-| 16         | IPv6/4      | char\[16\] | IPv6 address. Network byte order. The original client only supported IPv4 and only read the last 4 bytes to get the IPv4 address. However, the IPv4 address is written into the message as a 16 byte [IPv4-mapped IPv6 address](http://en.wikipedia.org/wiki/IPv6#IPv4-mapped_IPv6_addresses) (12 bytes *00 00 00 00 00 00 00 00 00 00 FF FF*, followed by the 4 bytes of the IPv4 address). |
-| 2          | port        | uint16\_t  | port number, network byte order                                                                                                                                                                                                                                                                                                                                                              |
+| 4          | time        | uint32     | the Time (version >= 31402). **Not present in version message.**                                                                                                                                                                                                                                                                                                                            |
+| 8          | services    | uint64_t  | same service(s) listed in [version](#version "wikilink")                                                                                                                                                                                                                                                                                                                                     |
+| 16         | IPv6/4      | char[16] | IPv6 address. Network byte order. The original client only supported IPv4 and only read the last 4 bytes to get the IPv4 address. However, the IPv4 address is written into the message as a 16 byte [IPv4-mapped IPv6 address](http://en.wikipedia.org/wiki/IPv6#IPv4-mapped_IPv6_addresses) (12 bytes *00 00 00 00 00 00 00 00 00 00 FF FF*, followed by the 4 bytes of the IPv4 address). |
+| 2          | port        | uint16_t  | port number, network byte order                                                                                                                                                                                                                                                                                                                                                              |
 
 Hexdump example of Network address
     structure
 
     0000   01 00 00 00 00 00 00 00  00 00 00 00 00 00 00 00  ................
     0010   00 00 FF FF 0A 00 00 01  20 8D                    ........ .
-    
+
     Network address:
      01 00 00 00 00 00 00 00                         - 1 (NODE_NETWORK: see services listed under version command)
      00 00 00 00 00 00 00 00 00 00 FF FF 0A 00 00 01 - IPv6: ::ffff:a00:1 or IPv4: 10.0.0.1
@@ -265,8 +263,8 @@ possibilities:
 | 0     | ERROR                | Any data of with this number may be ignored                                                                                                                                                                           |
 | 1     | MSG\_TX              | Hash is related to a transaction                                                                                                                                                                                      |
 | 2     | MSG\_BLOCK           | Hash is related to a data block                                                                                                                                                                                       |
-| 3     | MSG\_FILTERED\_BLOCK | Hash of a block header; identical to MSG\_BLOCK. Only to be used in getdata message. Indicates the reply should be a merkleblock message rather than a block message; this only works if a bloom filter has been set. |
-| 4     | MSG\_CMPCT\_BLOCK    | Hash of a block header; identical to MSG\_BLOCK. Only to be used in getdata message. Indicates the reply should be a cmpctblock message. See BIP 152 for more info.                                                   |
+| 3     | MSG_FILTERED_BLOCK | Hash of a block header; identical to MSG_BLOCK. Only to be used in getdata message. Indicates the reply should be a merkleblock message rather than a block message; this only works if a bloom filter has been set. |
+| 4     | MSG_CMPCT_BLOCK    | Hash of a block header; identical to MSG_BLOCK. Only to be used in getdata message. Indicates the reply should be a cmpctblock message. See BIP 152 for more info.                                                   |
 
 Other Data Type values are considered reserved for future
 implementations.
@@ -285,8 +283,6 @@ message.
 | 4          | bits         | uint32\_t                                                             | The calculated difficulty target being used for this block                                            |
 | 4          | nonce        | uint32\_t                                                             | The nonce used to generate this block… to allow variations of the header and compute different hashes |
 | 1          | txn\_count   | [var\_int](Protocol_documentation#Variable_length_integer "wikilink") | Number of transaction entries, this value is always 0                                                 |
-
-cf. [Block hashing algorithm](Block_hashing_algorithm "wikilink")
 
 ### Differential encoding
 
@@ -384,13 +380,12 @@ for more information.
 
 ### version / aries
 
-When a node creates an outgoing connection, it will immediately
-[advertise](Version_Handshake "wikilink") its version. The remote node
+When a node creates an outgoing connection, it will immediately advertise its version. The remote node
 will respond with its version. No further communication is possible
 until both peers have exchanged their version.
 
 Payload
-[4](https://github.com/gridcoin/Gridcoin-Research/blob/3ffccdb101cf412b7db846851b88606ba180915a/src/net.cpp#L744):
+[4](https://github.com/gridcoin-community/Gridcoin-Research/blob/3ffccdb101cf412b7db846851b88606ba180915a/src/net.cpp#L744):
 
 | Field Size | Description      | Data type | Comments                                                                                                                          |
 | ---------- | ---------------- | --------- | --------------------------------------------------------------------------------------------------------------------------------- |
@@ -405,7 +400,7 @@ Payload
 | TODO       | addrYou          | TODO      | TODO                                                                                                                              |
 | TODO       | addrMe           | TODO      | TODO                                                                                                                              |
 | 8          | nLocalHostNonce  | uint64\_t | 8 random bytes                                                                                                                    |
-| ?          | FormatSubVersion | string    | Clientversion [5](https://github.com/gridcoin/Gridcoin-Research/blob/250d96a5cff655b8648cfc7c55a97f047276d05c/src/util.cpp#L1517) |
+| ?          | FormatSubVersion | string    | Clientversion [5](https://github.com/gridcoin-community/Gridcoin-Research/blob/250d96a5cff655b8648cfc7c55a97f047276d05c/src/util.cpp#L1517) |
 | 4          | nBestHeight      | int       | Current blockheight                                                                                                               |
 | 34         | sGRCAddress      | string    | Your Gridcoin address                                                                                                             |
 
