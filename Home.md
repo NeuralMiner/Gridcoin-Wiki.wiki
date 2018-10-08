@@ -170,7 +170,6 @@ scientific computations instead of securing the blockchain.
       - HolyTransaction: <https://holytransaction.com/>
       - BTSABC: <https://bit.btsabc.org/#/market/OPEN.GRC_OPEN.BTC>
       - Bitshares-Light: <https://bitshares.org/>
-      - Door.One: <https://door.one/>
       - RUDEX: <https://staging.rudex.org/#/market/OPEN.GRC_OPEN.BTC>
       - bisq: <https://markets.bisq.network/?market=grc_btc>
       - Flyp.me: <https://flyp.me/>
