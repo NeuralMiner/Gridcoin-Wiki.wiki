@@ -7,61 +7,39 @@ Gridcoin community.
 
 #### Core Developers
 
-Rob Halförd - Founder
+Rob Halförd (@gridcoin) - Founder
 
-@gridcoin
+Marco Nilsson (@ravon) - Lead Developer
 
-Marco Nilsson - Lead Developer
+Paul Jensen (@ifoggz) - Developer
 
-@ravon
+Tomas Brod (@brod) - Developer
 
-Paul Jensen - Developer
-
-@ifoggz
-
-Tomas Brod - Developer
-
-@brod
-
-James Owens - Developer
-
-@jamescowens
+James Owens (@jamescowens) - Developer
 
 #### Client Builds
 
-Richard Leckinger - Launchpad
+Richard Leckinger (@caraka) - Ubuntu/Debian
 
-@caraka
+Acey (@acey1) - macOS
 
-Anonymous - macOS
+Martin Schimandl (@Git-Jiro) - macOS
 
-@acey1
+Albert Mikaelyan (@Tahvok) - AUR
 
-Martin Schimandl - macOS
-
-@Git-Jiro
-
-Albert Mikaelyan - AUR
-
-@Tahvok
+NeuralMiner (@NeuralMiner) - Chocolatey
 
 #### Whitelist Administrator
 
-Tobias Becke
-
-@quezacoatl
+Tobias Becke (@quezacoatl)
 
 #### Testnet Co-Ordinator
 
-Anonymous
-
-@barton26
+Barton26 (@barton26)
 
 #### Exchange Co-Ordinator / Point of Contact
 
-Anonymous
-
-@NeuralMiner
+NeuralMiner (@NeuralMiner)
 
 ### Community Websites
 
@@ -71,9 +49,9 @@ Anonymous
 
 ``` Web Developers ```
 
-@cm
+CM (@cm)
 
-@barton26
+Barton26 (@barton26)
 
 #### Gridcoin Stats
 
@@ -81,7 +59,7 @@ Anonymous
 
 **Owner**
 
-@startail
+Startail (@startail)
 
 #### GRC Explorer
 
@@ -89,7 +67,7 @@ Anonymous
 
 **Owner**
 
-@NeuralMiner
+NeuralMiner (@NeuralMiner)
 
 #### Gridcoin Science
 
@@ -97,13 +75,13 @@ Anonymous
 
 **Owner**
 
-@dutch
+Dutch (@dutch)
 
 #### Community Hangouts
 
 **Organizer**
 
-@Peppernrino @fkinglag
+Peppernrino (@Peppernrino) fkinglag (@fkinglag)
 
 **Schedule**
 
@@ -119,7 +97,7 @@ recognize you by - i.e. your IRC username
 
 **Organizer**
 
-@jringo
+Jringo (@jringo)
 
 **Schedule**
 
@@ -136,19 +114,19 @@ trusted with access to important accounts.
 
 ### Master Key Holders
 
-  - @quezacoatl, gh/quez
-  - @ravon
-  - @ifoggz
+  - Tobias Becke (@quezacoatl), gh/quez
+  - Marco Nilsson (@ravon)
+  - Paul Jensen (@ifoggz)
 
 ### Gridcoin on Github
 
 <https://github.com/gridcoin-community>
 
-  - @cm, gh/grctest
-  - @ravon, gh/denravonska
-  - @NeuralMiner, gh/NeuralMiner
-  - @brod, gh/Tomáš
+  - CM (@cm, gh/grctest
+  - Marco Nilsson (@ravon), gh/denravonska
+  - NeuralMiner (@NeuralMiner), gh/NeuralMiner
+  - Tomas Brod (@brod), gh/Tomáš
 
 ### Other Contributors
 
-Sebastian Kung @TheCharlatan - wallet development @huppdiwupp
+Sebastian Kung (@TheCharlatan) - wallet development @huppdiwupp

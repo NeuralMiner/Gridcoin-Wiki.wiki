@@ -68,7 +68,7 @@ Very attractive deflationary coin mint schedule (for investors).
 
 ## Integrated Research
 
-BOINC Miners earn Proof Of Research Interest Plus a Research Subsidy
+BOINC Miners earn Proof Of Research interest plus a research subsidy
 
 Researchers have a Savings Account capable of paying back payments up to
 6 months old (BOINC work must be done while Gridcoin Node is offline)
