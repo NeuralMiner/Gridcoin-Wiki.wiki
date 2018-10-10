@@ -101,13 +101,13 @@ do the following things:
     Enter `getmininginfo`. If your wallet has entered the blockchain,
     you will see ‘staking: true’. If you don’t see this, then your
     wallet has not been processed by the blockchain.
-  - Enter `rsa` in the debug console (Help -> Debug Window ->
+  - Enter `list rsa` in the debug console (Help -> Debug Window ->
     Console). If everything is working, then below “Payment Window: 14”
     you should see a list of CPID, Magnitude, Payment Magnitude, Daily
     Paid/Owed, and others. If nothing appears below Payment Window, then
     your CPID (from BOINC) has not been incorporated into the
     Blockchain.
-  - Enter `cpids` in the debug console. This will show a list of
+  - Enter `list cpids` in the debug console. This will show a list of
     projects that your CPID is attached to and your RAC. If “CPID Valid”
     is false, then either you have not joined the Gridcoin team, the
     BOINC project is not whitelisted, your RAC is too low, or your CPID
