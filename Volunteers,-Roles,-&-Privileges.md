@@ -43,15 +43,33 @@ NeuralMiner (@NeuralMiner)
 
 ### Community Websites
 
+***
+
 #### Gridcoin Official Website
 
 <https://gridcoin.us>
 
-``` Web Developers ```
+**Web Developers**
 
 CM (@cm)
 
 Barton26 (@barton26)
+
+***
+
+#### Gridcoin Science
+
+<https://gridcoin.science/>
+
+**Owner**
+
+Dutch (@dutch)
+
+***
+
+### Block Explorers
+
+***
 
 #### Gridcoin Stats
 
@@ -61,6 +79,8 @@ Barton26 (@barton26)
 
 Startail (@startail)
 
+***
+
 #### GRC Explorer
 
 <https://grcexplorer.neuralminer.io/>
@@ -69,13 +89,7 @@ Startail (@startail)
 
 NeuralMiner (@NeuralMiner)
 
-#### Gridcoin Science
-
-<https://gridcoin.science/>
-
-**Owner**
-
-Dutch (@dutch)
+***
 
 #### Community Hangouts
 
@@ -93,6 +107,8 @@ Gridcoin Mumble Information: Label: Gridcoin Address: 207.148.10.181
 Port: 64738 Username: Enter your username, try to pick one people will
 recognize you by - i.e. your IRC username
 
+***
+
 #### The Fireside
 
 **Organizer**
@@ -106,6 +122,8 @@ Thursdays @ 8pm EST
 **Location**
 
 Gridcoin Discord in #the-fireside channel
+
+***
 
 ## Privileges
 
