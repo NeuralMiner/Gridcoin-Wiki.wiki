@@ -51,7 +51,7 @@ previous build.
 
 `cd ~`
 
-`git clone `<https://github.com/gridcoin/Gridcoin-Research>
+`git clone `<https://github.com/gridcoin-community/Gridcoin-Research>
 
 `cd ~/Gridcoin-Research`
 
