@@ -188,8 +188,6 @@ scientific computations instead of securing the blockchain.
   - 3rd-Party wallets:
       - CoinVault: <https://coinvault.io>
       - Coinomi: <https://coinomi.com/>
-      - Paper Wallet Generator:
-        <https://walletgenerator.net/?currency=Gridcoin>
 
 <!-- end list -->
 
