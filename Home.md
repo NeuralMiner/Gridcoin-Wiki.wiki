@@ -171,7 +171,6 @@ scientific computations instead of securing the blockchain.
       - BTSABC: <https://bit.btsabc.org/#/market/OPEN.GRC_OPEN.BTC>
       - Bitshares-Light: <https://bitshares.org/>
       - RUDEX: <https://staging.rudex.org/#/market/OPEN.GRC_OPEN.BTC>
-      - bisq: <https://markets.bisq.network/?market=grc_btc>
       - Flyp.me: <https://flyp.me/>
       - SouthXchange: <https://www.southxchange.com/Market/Book/GRC/BTC>
 
