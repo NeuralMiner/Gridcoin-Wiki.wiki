@@ -1,4 +1,5 @@
   * [Home](./Home)
+    * [Gridcoin Oracle](./Gridcoin-Oracle-(Scraper))
   * zArchive
     * [Advantages & Features](./zArchive~Advantages-&-Features)
     * [Builders and Maintainers](./zArchive~Builders-and-Maintainers)
