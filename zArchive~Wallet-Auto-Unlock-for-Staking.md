@@ -1,3 +1,5 @@
+**THIS FUNCTIONALITY IS INSECURE AND IS REMOVED IN VERSION 4.0.2.0+**
+
 To make use of the auto unlock feature in the GridcoinResearch wallet:
 
   - Click Help -> Debug Window -> Console
