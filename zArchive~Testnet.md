@@ -88,12 +88,12 @@ guidance
     bantime=60
 
     ## These Addnodes are for TESTNET only. See Slack for further details.
-    addnode=vancouver01.gridcoin.ifoggz-network.xyz
-    addnode=toronto01.gridcoin.ifoggz-network.xyz
-    addnode=test.grcpool.com
-    addnode=testnet.grcnode.co.uk
+    addnode=addnode-us-central.cycy.me
+    addnode=ec2-3-81-39-58.compute-1.amazonaws.com
+    addnode=gridcoin.network
+    addnode=gridhost.ddns.net
+    addnode=tarmoilves.eu
     addnode=testnet.dihelix.com
-    addnode=ormgas.com
 
     ## BOINC account settings, i.e. your BOINC CPID & E-Mail
     ## Use INVESTOR for Investor or Pool Mining
