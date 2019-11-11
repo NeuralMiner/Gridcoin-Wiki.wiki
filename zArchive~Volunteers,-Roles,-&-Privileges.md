@@ -13,8 +13,6 @@ Marco Nilsson (@ravon) - Lead Developer
 
 Paul Jensen (@ifoggz) - Developer
 
-Tomas Brod (@brod) - Developer
-
 James Owens (@jamescowens) - Developer
 
 #### Client Builds
@@ -55,17 +53,6 @@ CM (@cm)
 
 Barton26 (@barton26)
 
-***
-
-#### Gridcoin Science
-
-<https://gridcoin.science/>
-
-**Owner**
-
-Dutch (@dutch)
-
-***
 
 ### Block Explorers
 
@@ -95,7 +82,7 @@ NeuralMiner (@NeuralMiner)
 
 **Organizer**
 
-Peppernrino (@Peppernrino) fkinglag (@fkinglag)
+fkinglag (@fkinglag)
 
 **Schedule**
 
