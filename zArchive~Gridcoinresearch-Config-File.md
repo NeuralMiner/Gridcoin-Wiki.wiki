@@ -41,12 +41,13 @@ behavior. See [Testnet](Testnet "wikilink") for more
 
     #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-    ## BOINC account settings, i.e. your BOINC CPID & E-Mail
-    ## Use INVESTOR for Investor or Pool Mining
-    PrimaryCPID=INVESTOR
-    email=INVESTOR
+    ## BOINC account E-Mail
+    ## Use blank or INVESTOR for Investor or Pool Mining
+    ## Note the PrimaryCPID field is deprecated and ignored since the Denise
+    ## release.
+    email=
 
-    ## Port 32749/TCP required for Inbound Connections
+    ## Port 32749/TCP open or forwarded required for Inbound Connections
     ## (Not required but highly recommended)
     listen=1
 
@@ -72,6 +73,8 @@ behavior. See [Testnet](Testnet "wikilink") for more
 
     ## Windows (Note the double backslashes are necessary)
     #boincdatadir=C:\\ProgramData\\BOINC\\
+    
+    ## This should almost never be necessary.
     #boincappdir=C:\\Program Files\\BOINC\\
 
     ## Linux
@@ -91,7 +94,6 @@ behavior. See [Testnet](Testnet "wikilink") for more
     ## Manually Set-up Ports
     #upnp=false
     #externalip=<Your IP Address>
-    #port=32748
 
 ## Addnodes
 
@@ -116,15 +118,6 @@ lot of these options here: <https://en.bitcoin.it/wiki/Running_Bitcoin>
 
 A few additions which are specific to Gridcoin are listed below:
 
-**Auto-unlock feature - use encrypted wallet for staking**
-
-See:
-[Wallet\_Auto-unlock\_for\_staking](Wallet_Auto-unlock_for_staking "wikilink")
-
-**exportmagnitude=true**
-
-GRC will export mags to CSV once per day.
-
 **suppressupgrade=true**
 
 Blocks client from upgrading on its own.
@@ -135,19 +128,12 @@ Turns off DDOS security in GRC client. Not recommended.
 
 **debug=true**
 
-Let your node receive tons of extra messages in debug.log and
-debug2.log.
+Let your node receive tons of extra messages in debug.log.
 
 If you lose disk space you can set debug=false in the config file and
 delete your debug.log. After version 3.3.0.8 Gridcoin shrinks its
 debug logs every time you boot down to about 150k, so it should
 technically stay very manageable from this point forward.
-
-**debug2=true**
-
-A way for tester to focus on up to date issues in a succinct manner -
-but you don't have to set it as it will just wretch out a lot of stuff
-that Rob is working on...
 
 **reboot=1**
 
@@ -173,10 +159,6 @@ Seems to prevent crashes rather than supressreboot.
 
 Prevent wallet from talking to you. This feature was removed in wallet
 v3.5.9.4.
-
-**UpdatingLeaderboard=false**
-
-Don't update Neural Network while wallet is on.
 
 **poolmining=true**
 
