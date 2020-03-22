@@ -73,9 +73,6 @@ behavior. See [Testnet](Testnet "wikilink") for more
 
     ## Windows (Note the double backslashes are necessary)
     #boincdatadir=C:\\ProgramData\\BOINC\\
-    
-    ## This should almost never be necessary.
-    #boincappdir=C:\\Program Files\\BOINC\\
 
     ## Linux
     #boincdatadir=/var/lib/boinc-client/
