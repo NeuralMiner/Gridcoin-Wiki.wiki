@@ -1,7 +1,7 @@
   * [Home](./Home)
     * [Gridcoin Oracle](./Gridcoin-Oracle-(Scraper))
     * [List of Addnodes](./List-of-Addnodes)
-    * [Gridcoinresearch Config File](./zArchive~Gridcoinresearch-Config-File)
+    * [Gridcoinresearch Config File](./Gridcoinresearch-Config-File)
 
   * zArchive
     * [Advantages & Features](./zArchive~Advantages-&-Features)
