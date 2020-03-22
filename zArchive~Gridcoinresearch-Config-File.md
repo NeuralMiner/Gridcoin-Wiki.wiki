@@ -116,50 +116,6 @@ Most of Gridcoin's config file flags and command line arguments are
 taken directly from Bitcoin, and you can find a list which explains a
 lot of these options here: <https://en.bitcoin.it/wiki/Running_Bitcoin>
 
-A few additions which are specific to Gridcoin are listed below:
-
-**suppressupgrade=true**
-
-Blocks client from upgrading on its own.
-
-**suppressban=true**
-
-Turns off DDOS security in GRC client. Not recommended.
-
 **debug=true**
 
 Let your node receive tons of extra messages in debug.log.
-
-If you lose disk space you can set debug=false in the config file and
-delete your debug.log. After version 3.3.0.8 Gridcoin shrinks its
-debug logs every time you boot down to about 150k, so it should
-technically stay very manageable from this point forward.
-
-**reboot=1**
-
-On invalid checkpoints do not enter safemode, but retry.
-
-**showorphans=true**
-
-Option to let you decide if you want to see the orphaned transactions in
-your transaction list - helpful for debugging them. Usually, coinstake
-transactions that are not in the main chain are removed from the list.
-
-**suppressrestart=true**
-
-Stop client from automated restarting. Became default. If anyone wants
-the wallet to reboot after it reorganizes the chain they will have to
-add suppressreboot=false
-
-**suppressreboot=true**
-
-Seems to prevent crashes rather than supressreboot.
-
-**suppressvoice=true**
-
-Prevent wallet from talking to you. This feature was removed in wallet
-v3.5.9.4.
-
-**poolmining=true**
-
-Tell the wallet you are in the pool.
