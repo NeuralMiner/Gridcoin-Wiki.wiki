@@ -1,13 +1,9 @@
 To start getting rewarded for the research you perform you will need a
 handful of coins. Coins can be purchased on one of these exchanges:
 
-  - C-Cex: <https://c-cex.com/?p=grc-btc> (GRC/BTC and GRC/USD trading
-    pairs)
-  - Bittrex: <https://bittrex.com/Market/?MarketName=BTC-GRC>
+  - SouthXchange: <https://www.southxchange.com/>
+  - txbit: <https://txbit.io/>
   - HolyTransaction: <https://holytransaction.com/>
-  - RUDEX: <https://staging.rudex.org/#/market/OPEN.GRC_OPEN.BTC>
-  - bisq: <https://bisq.network/>
-  - Flyp.me: <https://flyp.me/>
 
 You can also get some free coins from one of these faucets:
 
