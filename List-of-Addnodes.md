@@ -36,7 +36,6 @@ Linux:   `/home/<username>/.GridcoinResearch`
 | tarmoilves.eu                              | Estonia |
 | vancouver01.gridcoin.ifoggz-network.xyz    | Canada |
 | **Unreachable (offline or reached max connections)** |
-| de.gridcoin.pl                             | Germany |
 | grcexplorer.neuralminer.io                 | US |
 | gridcoin.asia                              | Unknown |
 | gridcoin.bunnyfeet.fi                      | US-west |
@@ -57,13 +56,11 @@ Linux:   `/home/<username>/.GridcoinResearch`
 | gridcoin.univunix.com                      | Luxembourg |
 | ils.gridcoin.co.il                         | Canada |
 | is.gridcoin.pl                             | Iceland |
-| no.gridcoin.pl                             | Norway |
 | node.gridcoin.us                           | US |
 | node.gridcoinapp.xyz                       | Germany |
 | quebec.gridcoin.co.il                      | Canada |
 | seattle.gridcoin.stablenode.net            | US-west |
 | toronto01.gridcoin.ifoggz-network.xyz      | Canada |
-| uk.gridcoin.pl                             | UK
 
 ### Testnet
 | Node | Region |    
