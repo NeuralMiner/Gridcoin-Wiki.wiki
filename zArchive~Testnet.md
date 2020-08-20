@@ -7,12 +7,10 @@ client ahead of rollout to the main production network. Users may choose
 to run a testnet client to assist in client development, anyone choosing
 to do this should follow this guide.
 
-## Gridcoin Slack or Rocket chat
+## Gridcoin Slack
 
-Anybody wanting to run a client on Testnet should join either the
-Gridcoin Slack and/ot the Gridcoin Rocket chat #testnet Channel
-
-[1](https://chat.gridcoin.io/)
+Anybody wanting to run a client on Testnet should join
+Gridcoin Slack and go to the #testnet Channel
 
 ## Testnet Client
 
