@@ -33,7 +33,7 @@ Tobias Becke (@quezacoatl)
 
 #### Testnet Co-Ordinator
 
-Barton26 (@barton26)
+
 
 #### Exchange Co-Ordinator / Point of Contact
 
