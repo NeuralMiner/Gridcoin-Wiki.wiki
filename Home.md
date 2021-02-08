@@ -1,3 +1,5 @@
+# **This wiki is deprecated. See the new wiki for more up to date information:** [https://gridcoin.us/wiki](https://gridcoin.us/wiki)
+
 ![](https://i.imgur.com/Xt2bOyw.png)
 
 ## Gridcoin Introduction
