@@ -1,3 +1,5 @@
+# **This wiki is deprecated. See the new wiki for more up to date information:** [https://gridcoin.us/wiki/addnodes](https://gridcoin.us/wiki/addnodes)
+
 # Gridcoin addnodes
 ### This is a list of nodes for your gridcoinresearch.conf file to make syncing much smoother.  
 
