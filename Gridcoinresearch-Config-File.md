@@ -1,3 +1,5 @@
+# **This wiki is deprecated. See the new wiki for more up to date information:** [https://gridcoin.us/wiki/config-file](https://gridcoin.us/wiki/config-file)
+
 ## Default gridcoinresearch.conf location
 
     Windows:  %AppData%\GridcoinResearch\
