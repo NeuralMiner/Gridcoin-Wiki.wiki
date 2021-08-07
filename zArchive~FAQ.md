@@ -1,3 +1,8 @@
+# **This wiki is deprecated. See the new wiki for more up to date information:** [https://gridcoin.us/wiki/faq](https://gridcoin.us/wiki/faq)
+
+<br>
+<br>
+
 # Most frequent questions
 
 ## I am mining for the pool but the wallet still shows INVESTOR and 0 magnitude. Is that ok?
